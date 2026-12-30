@@ -1,0 +1,422 @@
+{
+  "/Users/pranaysarkar/Desktop/FreelanceOS/test-scrape.js": {
+    "mtime": 1778440855.1313193,
+    "hash": "f481653dbe357dae6c6bf2df3ace9f19"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/postcss.config.mjs": {
+    "mtime": 1776075698.2217093,
+    "hash": "239f3ebf717465dc636818a1a619398d"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/test-apify.js": {
+    "mtime": 1778417709.231947,
+    "hash": "ca47aab3fb380b8fbdb39c2614fe313b"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/next-env.d.ts": {
+    "mtime": 1778545310.637106,
+    "hash": "2a74d3909800ca5467fa83b0ab4a4890"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/tailwind.config.ts": {
+    "mtime": 1778369910.8355975,
+    "hash": "9e47f51a736d5dae3f5a10d2b2c1528f"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/test-website.js": {
+    "mtime": 1778440811.5288892,
+    "hash": "90c096f1fba131c2a3bb0c799148523b"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/test_apify.js": {
+    "mtime": 1778417357.1454427,
+    "hash": "a6a3a9b7f0bf2b4e00ed428e6f6aba11"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/eslint.config.mjs": {
+    "mtime": 1776075681.8022816,
+    "hash": "dfa1f5f6a7037bf39dc510f30b180002"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/test_google_places.js": {
+    "mtime": 1778511439.2200265,
+    "hash": "ba38d83ed4c40e0ee4123ff4e5d5bbb5"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/test-phone.ts": {
+    "mtime": 1778517900.3114986,
+    "hash": "6578252c56eea1c05bea4357a64e4fe1"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/next.config.ts": {
+    "mtime": 1776075681.8036804,
+    "hash": "9b77af189a21a7a64e4bd7a426f64176"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/tests/discoverCache.test.ts": {
+    "mtime": 1778536823.6365988,
+    "hash": "cdbb12175d0ed8dc4cc9603209247d6a"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.config.ts": {
+    "mtime": 1776676155.6162395,
+    "hash": "33531c9f3ba21f31ac03048af58f082e"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/proxy.ts": {
+    "mtime": 1776676188.067137,
+    "hash": "a2fdf8bda1bf56419f302d0d5f28daf9"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts": {
+    "mtime": 1776676172.8618186,
+    "hash": "e3744653a8975c7f66e76b992a7cae9b"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/layout.tsx": {
+    "mtime": 1778417082.7529562,
+    "hash": "281c55d69203e9de739ae6c7ef035037"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/page.tsx": {
+    "mtime": 1776651162.249733,
+    "hash": "2ecfba47c5bfd082c247039bafffbe5c"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/route.ts": {
+    "mtime": 1778417674.3207922,
+    "hash": "f8a6a92569e3f3359d68f265ca6f4669"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/clients/route.ts": {
+    "mtime": 1778417655.999049,
+    "hash": "928de35c63dad465bd096fb1541f985c"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts": {
+    "mtime": 1778544978.52702,
+    "hash": "ab43a0d6a30f7fce5ec88bc136c699d0"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/auth/register/route.ts": {
+    "mtime": 1776657037.087102,
+    "hash": "280aa42585896076da351b7eb80a447c"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/auth/[...nextauth]/route.ts": {
+    "mtime": 1776657018.801513,
+    "hash": "835a923af49caabac19106f745ac0e3d"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/stats/route.ts": {
+    "mtime": 1778365087.1118872,
+    "hash": "9de2d3ff4b850e2a5e6caf4dbc092f50"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(auth)/layout.tsx": {
+    "mtime": 1776657048.4751515,
+    "hash": "e2fa2bc097d65393bea2311159107ca6"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(auth)/signup/page.tsx": {
+    "mtime": 1776657322.908623,
+    "hash": "5b776add316930e9e5968514bac92f6b"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(auth)/login/page.tsx": {
+    "mtime": 1776657139.0219536,
+    "hash": "bd61eb58621d824bc5396452213f8eb1"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/layout.tsx": {
+    "mtime": 1778421041.8599195,
+    "hash": "c24b66acc200480e82024bee834d2481"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/clients/page.tsx": {
+    "mtime": 1778417665.8115473,
+    "hash": "9b3f91e96e77e78b8d000967078d2e06"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx": {
+    "mtime": 1778545164.9340315,
+    "hash": "01a6e5a1dc387a1ca2fd129f302c1126"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/dashboard/page.tsx": {
+    "mtime": 1778414894.5495641,
+    "hash": "59240af85cfd3af7bd75e4563d49b899"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/SectionBadge.tsx": {
+    "mtime": 1776116414.7692807,
+    "hash": "f5ed3d86085c61c3005cf646151bd339"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/world-map.tsx": {
+    "mtime": 1776533044.3895042,
+    "hash": "fe9f01486d67c8302d0043b390d91d83"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/AnimatedCounter.tsx": {
+    "mtime": 1776583694.7976408,
+    "hash": "0edb0bf75fd18d2372bce3b315bf5f09"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/terminal.tsx": {
+    "mtime": 1776551354.6087756,
+    "hash": "be292ada4d6ae5d9f07c85a5011876f6"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/sparkles.tsx": {
+    "mtime": 1776535133.5068157,
+    "hash": "469d39eec8b45702393bd53c0b76e473"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/hover-border-gradient.tsx": {
+    "mtime": 1776532933.4252264,
+    "hash": "fc2ec3e209bb5097ed857583bba7f6af"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/3d-card.tsx": {
+    "mtime": 1776597217.306215,
+    "hash": "cee097a446c336d46dfaf52dfe7249e6"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/Logo.tsx": {
+    "mtime": 1776698031.2263706,
+    "hash": "a3cf7995f8daab3e2208c8c4e976a4b3"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/WobbleCard.tsx": {
+    "mtime": 1776116403.9880288,
+    "hash": "f2cf4a5773faae385a2d6241ef8b882c"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/floating-dock.tsx": {
+    "mtime": 1776533656.6182306,
+    "hash": "f5fbe710482df3e8eb7ab0d6771f1b57"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/resizable-navbar.tsx": {
+    "mtime": 1776534212.9494379,
+    "hash": "e84238e6e3712d28ba5f76ba599ff895"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/encrypted-text.tsx": {
+    "mtime": 1778417687.1094763,
+    "hash": "d1b2325d9b9cc03b0237c35b2dd31793"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/Hero.tsx": {
+    "mtime": 1776535222.182032,
+    "hash": "9316b32e56714ae861887a4a28eb0c8e"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/Pricing.tsx": {
+    "mtime": 1776596407.2863305,
+    "hash": "2400593ce0cbdd7e18b3145224800ba8"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/Features.tsx": {
+    "mtime": 1776558532.0350275,
+    "hash": "a6ccd636e42dc23393a5bca1b503b3c0"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/HowItWorks.tsx": {
+    "mtime": 1776558261.3602047,
+    "hash": "7f0bdccadae25fbb7674f9e3b6cf942d"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/FinalCTA.tsx": {
+    "mtime": 1776597370.1420197,
+    "hash": "f633b75f164d7dcdd55d87e77ed40ec1"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/Testimonials.tsx": {
+    "mtime": 1776592793.900057,
+    "hash": "a674af8e56064b20b6d22cfd6e35fa6a"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/LogoMarquee.tsx": {
+    "mtime": 1776535190.5469887,
+    "hash": "2925c40908334d9bba8aa38d2660e777"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/GlobeCTA.tsx": {
+    "mtime": 1776651617.3017209,
+    "hash": "57b9b86c2918c8ddc75ef1866b5aa42a"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/SuccessNumbers.tsx": {
+    "mtime": 1776583547.5181105,
+    "hash": "b50d1e8c7ffecd973200d892a49f3a15"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx": {
+    "mtime": 1776122056.6442404,
+    "hash": "19832e2c1c0972d75f9d7bf0e2c4798e"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/FAQ.tsx": {
+    "mtime": 1776595890.8256166,
+    "hash": "8da1d2cabab3aae8320bbc1d7d6cd0d6"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/Problem.tsx": {
+    "mtime": 1776547214.6756577,
+    "hash": "05cf8148df5a19d94c639d1a52d31783"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverFilters.tsx": {
+    "mtime": 1778545184.4828358,
+    "hash": "12bafba3e41a26f353c9198a02af2999"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverEmpty.tsx": {
+    "mtime": 1778544951.7253149,
+    "hash": "b4ec9d5671d8ea7d06345caffc88f1aa"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/ScoreRing.tsx": {
+    "mtime": 1778544951.5206053,
+    "hash": "6d3eec2eee581e12b83cee178cc396e5"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/SourceChip.tsx": {
+    "mtime": 1778544951.6228616,
+    "hash": "961e28ddbfb804accef0c95bb78d0dd1"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx": {
+    "mtime": 1778545346.8521645,
+    "hash": "be23702af0ee6c42e151ce4b8801e748"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverLoading.tsx": {
+    "mtime": 1778544952.759148,
+    "hash": "1d730cd4ba6ee8ea11b757b35469cba6"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/BulkActionBar.tsx": {
+    "mtime": 1778545184.3520937,
+    "hash": "7865821f068828a6f3ef1f1f3afbe167"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/GapBadge.tsx": {
+    "mtime": 1778545189.3940132,
+    "hash": "18a5be5a30f8d9353177fc904c7a7971"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/auth/AuthRightPanel.tsx": {
+    "mtime": 1776657092.6797023,
+    "hash": "197b4de46e3afe5d7e47cd2aabdf6ec2"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Navbar.tsx": {
+    "mtime": 1778365112.5775888,
+    "hash": "ad93a1b60e953afb32871b3fafea3eb8"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/TopBar.tsx": {
+    "mtime": 1778365168.2458737,
+    "hash": "fd1d2556b7d4ea722aae4a24e81e6d64"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Container.tsx": {
+    "mtime": 1776111594.6836636,
+    "hash": "6ab9d4bca5b984fc6e26e94a8a98b37e"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/BottomNav.tsx": {
+    "mtime": 1778365242.6316867,
+    "hash": "8e3855b31f4870c39300da597b1b23e7"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/FloatingDock.tsx": {
+    "mtime": 1778365138.6661701,
+    "hash": "0fb2ff705e692b4cef134c1ff5f63e18"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Footer.tsx": {
+    "mtime": 1778365130.252952,
+    "hash": "2e6ef133c44f3cc42ff60a839c171ff5"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/LandingShell.tsx": {
+    "mtime": 1778369207.3012905,
+    "hash": "a2c6d5eae234c43e70475a51b3167c03"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Sidebar.tsx": {
+    "mtime": 1778421027.5679798,
+    "hash": "5972e2c6317cc191c9c297ac13afdff0"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/anime/FreelancerCharacter.tsx": {
+    "mtime": 1776116388.8265283,
+    "hash": "f2959cd4c8f2c5c8a0ebe5792144908e"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/hooks/useDiscoverKeyboard.ts": {
+    "mtime": 1778544951.9825094,
+    "hash": "bad7694e54880798fbfab0396983fc98"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/utils.ts": {
+    "mtime": 1776189459.3440926,
+    "hash": "9a4cc6f9f3155ffdc1fa7c2c097f6429"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/db.ts": {
+    "mtime": 1776656970.5685503,
+    "hash": "d7c426ab7d3c9a0f408754d4e4c71f3b"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/Pitch.ts": {
+    "mtime": 1778365020.8551464,
+    "hash": "140b7b462f606870407ab992b27eb677"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/Deal.ts": {
+    "mtime": 1778365031.7995343,
+    "hash": "3a95ea380425ab720bf5248a24272b31"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/Client.ts": {
+    "mtime": 1778417578.3728633,
+    "hash": "78f612ed9cd5bb64c385777fe78a02a2"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/Notification.ts": {
+    "mtime": 1778365041.2561016,
+    "hash": "808126d944a9abf96c16d8f874d28777"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/DiscoverCache.ts": {
+    "mtime": 1778544952.868719,
+    "hash": "55aa02660b6fe5e328f4406efc6a3ad9"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/User.ts": {
+    "mtime": 1776656988.2134144,
+    "hash": "1afb8bbab13c27a0e9bb62249423a414"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/PROJECT_STATUS.md": {
+    "mtime": 1778362864.336488,
+    "hash": "0039ff46f7add22089421a09e7e9a62e"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/FREELANCEOS_DOCUMENTATION.md": {
+    "mtime": 1778363690.7192116,
+    "hash": "241625a8265ce63cb6f02de4dcfcd5a8"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/README.md": {
+    "mtime": 1776075681.801454,
+    "hash": "f15aaa42d5d299d091b1171097ea56ad"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/AGENTS.md": {
+    "mtime": 1778362211.3157642,
+    "hash": "407b905a047b8f3c4879c7fc27df0450"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/PRD_FREELANCEOS.md": {
+    "mtime": 1776092598.0,
+    "hash": "67a9f0452b2ae53aeb9459f1fc8e5b55"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/TRD_FREELANCEOS.md": {
+    "mtime": 1776092598.0,
+    "hash": "d1bf94e6c1c959bc48c875b4d670856d"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/CLAUDE.md": {
+    "mtime": 1778362204.8365886,
+    "hash": "1f6f3671929b82ec816b5531db6500ba"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/docs/discovery_architecture.md": {
+    "mtime": 1778535757.747545,
+    "hash": "928cee9fb845f241a62fe76bd32fd6db"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/docs/discovery_blueprint.md": {
+    "mtime": 1778544064.6789763,
+    "hash": "52a84d5b51c3510af16599bd6266f83b"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/public/file.svg": {
+    "mtime": 1776075698.222839,
+    "hash": "d09f95206c3fa0bb9bd9fefabfd0ea71"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/public/vercel.svg": {
+    "mtime": 1776075698.2232776,
+    "hash": "c0af2f507b369b085b35ef4bbe3bcf1e"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/public/next.svg": {
+    "mtime": 1776075698.2239566,
+    "hash": "8e061864f388b47f33a1c3780831193e"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/public/globe.svg": {
+    "mtime": 1776075698.2244153,
+    "hash": "2aaafa6a49b6563925fe440891e32717"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/public/window.svg": {
+    "mtime": 1776075698.224856,
+    "hash": "a2760511c65806022ad20adf74370ff3"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/public/cta/escrow.png": {
+    "mtime": 1776596309.2962132,
+    "hash": "14d701fdda760187c59b9f12fd539c01"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/public/cta/revenue.png": {
+    "mtime": 1776596309.2911773,
+    "hash": "102b433e2247aaa7a7ca63f483256b95"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/public/cta/pipeline.png": {
+    "mtime": 1776596309.2870479,
+    "hash": "8cf499b1cad8a08ffacc4e7c18fe21de"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/public/cta/pitch.png": {
+    "mtime": 1776596309.2835586,
+    "hash": "9acd12eccb5a900ca5a0fb214912c6f9"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/public/avatars/av4.png": {
+    "mtime": 1776596935.6855261,
+    "hash": "70650007117de36a4a43f27259435779"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/public/avatars/av5.png": {
+    "mtime": 1776596935.690255,
+    "hash": "89f39228553763fb0be28971a92276b3"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/public/avatars/av2.png": {
+    "mtime": 1776596935.6769824,
+    "hash": "81edc5810d9ffa55bda221c754d5338a"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/public/avatars/av3.png": {
+    "mtime": 1776596935.6808312,
+    "hash": "21ec5df722d72f3950447fe38678d2e0"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/public/avatars/av1.png": {
+    "mtime": 1776596935.6731164,
+    "hash": "ad31255750fef5168e552991c73bf126"
+  },
+  "/Users/pranaysarkar/Desktop/FreelanceOS/public/sounds/sound.ogg": {
+    "mtime": 1776553435.686797,
+    "hash": "a34ac19f4afae63adc5d2f7bc970c07f"
+  }
+}

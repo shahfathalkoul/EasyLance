@@ -1,0 +1,859 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@import "tailwindcss";
+@config "../../tailwind.config.ts";
+
+/* ============================================================
+   FREELANCEOS — DESIGN SYSTEM v2.0
+   Inspired by Raycast · Nuraform · Resend
+   Deep black · True red · Sharp corners · Editorial type
+   ============================================================ */
+
+:root {
+  /* Background system — true near-black */
+  --color-bg: #060608;
+  --color-surface: #0D0D12;
+  --color-surface-2: #131319;
+  --color-surface-3: #1A1A22;
+
+  /* Borders — very subtle */
+  --color-border: rgba(255, 255, 255, 0.06);
+  --color-border-hover: rgba(255, 255, 255, 0.12);
+
+  /* Text */
+  --color-text-primary: #FAFAFA;
+  --color-text-secondary: #8A8A9A;
+  --color-text-muted: #4A4A5A;
+
+  /* Accent — Raycast red */
+  --color-accent: #E5484D;
+  --color-accent-dim: rgba(229, 72, 77, 0.10);
+  --color-accent-border: rgba(229, 72, 77, 0.22);
+  --color-accent-glow: rgba(229, 72, 77, 0.06);
+
+  /* Dashboard multi-color palette */
+  --dash-blue:   #3B82F6;
+  --dash-red:    #E5484D;
+  --dash-yellow: #F59E0B;
+  --dash-green:  #10B981;
+  --dash-purple: #8B5CF6;
+
+  /* Semantic */
+  --color-success: #00C9A7;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+
+  /* Radius — sharp by default */
+  --radius-sm: 2px;
+  --radius: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-pill: 9999px;
+}
+
+/* ============================================================
+   RESET + BASE
+   ============================================================ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-optical-sizing: auto;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  /* Subtle grain texture for premium feel */
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.03'/%3E%3C/svg%3E");
+  background-attachment: fixed;
+}
+
+::selection {
+  background-color: var(--color-accent-dim);
+  color: var(--color-text-primary);
+}
+
+/* ============================================================
+   SCROLLBAR
+   ============================================================ */
+
+::-webkit-scrollbar {
+  width: 3px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-surface-3);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent);
+}
+
+/* ============================================================
+   TYPOGRAPHY SYSTEM
+   ============================================================ */
+
+.text-display {
+  font-size: clamp(52px, 8vw, 96px);
+  font-weight: 800;
+  line-height: 1.0;
+  letter-spacing: -0.04em;
+  color: var(--color-text-primary);
+}
+
+.text-heading {
+  font-size: clamp(32px, 4vw, 52px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--color-text-primary);
+}
+
+.text-subhead {
+  font-size: clamp(16px, 2vw, 20px);
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--color-text-secondary);
+}
+
+.text-body {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--color-text-secondary);
+}
+
+.text-caption {
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--color-text-muted);
+}
+
+.text-mono {
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  font-size: 13px;
+  letter-spacing: -0.01em;
+}
+
+/* ============================================================
+   SECTION BADGE — red dot + ALL CAPS label
+   ============================================================ */
+
+.section-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.section-badge::before {
+  content: '';
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: var(--color-accent);
+  flex-shrink: 0;
+}
+
+/* ============================================================
+   BUTTONS — sharp rectangular, no pill shapes
+   ============================================================ */
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 22px;
+  background-color: var(--color-accent);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  border-radius: var(--radius);
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+  white-space: nowrap;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 22px;
+  background-color: transparent;
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  border-radius: var(--radius);
+  border: 1px solid var(--color-border);
+  cursor: pointer;
+  text-decoration: none;
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+  white-space: nowrap;
+}
+
+.btn-ghost:hover {
+  border-color: var(--color-border-hover);
+  color: var(--color-text-primary);
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+/* ============================================================
+   CARDS — sharp corners, minimal
+   ============================================================ */
+
+.card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  transition: border-color 0.2s ease;
+}
+
+.card:hover {
+  border-color: var(--color-border-hover);
+}
+
+.card-surface-2 {
+  background-color: var(--color-surface-2);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+/* ============================================================
+   LAYOUT
+   ============================================================ */
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding: 0 48px;
+  }
+}
+
+.section-py {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+@media (max-width: 768px) {
+  .section-py {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+}
+
+/* ============================================================
+   DIVIDERS
+   ============================================================ */
+
+.divider {
+  height: 1px;
+  background: var(--color-border);
+  width: 100%;
+}
+
+/* ============================================================
+   CSS ANIMATIONS — GPU only, no JS
+   ============================================================ */
+
+/* Light trail ambient drift — hero diagonal beams */
+@keyframes trail-drift {
+  0%, 100% { transform: rotate(-38deg) translateY(0px) scaleX(1); opacity: 0.7; }
+  50%       { transform: rotate(-38deg) translateY(-12px) scaleX(1.04); opacity: 1; }
+}
+
+@keyframes trail-drift-r {
+  0%, 100% { transform: rotate(38deg) translateY(0px) scaleX(1); opacity: 0.4; }
+  50%       { transform: rotate(38deg) translateY(10px) scaleX(1.03); opacity: 0.65; }
+}
+
+/* Tab progress bar — fills width 0→100% */
+@keyframes tab-progress {
+  from { width: 0%; }
+  to   { width: 100%; }
+}
+
+/* Light sweep — shimmer across a card border/surface */
+@keyframes light-sweep {
+  0%   { background-position: -200% center; }
+  100% { background-position:  200% center; }
+}
+
+/* Fade up — generic section entrance */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Marquee — logos row */
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-reverse {
+  0% {
+    transform: translateX(-50%);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 35s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee-reverse {
+  display: flex;
+  width: max-content;
+  animation: marquee-reverse 35s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee:hover,
+.animate-marquee-reverse:hover {
+  animation-play-state: paused;
+}
+
+/* Character floating elements */
+@keyframes float-bob {
+
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes float-chaos {
+  0% {
+    transform: translate(0px, 0px) rotate(0deg);
+  }
+
+  33% {
+    transform: translate(4px, -8px) rotate(5deg);
+  }
+
+  66% {
+    transform: translate(-3px, -12px) rotate(-4deg);
+  }
+
+  100% {
+    transform: translate(0px, 0px) rotate(0deg);
+  }
+}
+
+@keyframes fly-right {
+  0% {
+    transform: translateX(0) translateY(0);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateX(50px) translateY(-16px);
+    opacity: 0;
+  }
+}
+
+@keyframes float-up {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(-40px);
+    opacity: 0;
+  }
+}
+
+@keyframes pin-bounce {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes confetti-fall {
+  0% {
+    transform: translateY(-16px) rotate(0deg);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(50px) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes sweat-drop {
+
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.7;
+  }
+
+  50% {
+    transform: translateY(3px);
+    opacity: 1;
+  }
+}
+
+/* Glow pulse — subtle */
+@keyframes glow-pulse {
+
+  0%,
+  100% {
+    opacity: 0.3;
+  }
+
+  50% {
+    opacity: 0.7;
+  }
+}
+
+/* Shimmer — skeleton loaders */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Fade in down — navbar entry */
+@keyframes fade-in-down {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Scale in — subtle entrance */
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ============================================================
+   SKELETON
+   ============================================================ */
+
+.skeleton {
+  background: linear-gradient(90deg,
+      var(--color-surface) 25%,
+      var(--color-surface-2) 50%,
+      var(--color-surface) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radius);
+}
+
+/* ============================================================
+   MARQUEE WRAPPER
+   ============================================================ */
+
+.marquee-wrapper {
+  overflow: hidden;
+  width: 100%;
+  mask-image: linear-gradient(to right,
+      transparent 0%,
+      black 8%,
+      black 92%,
+      transparent 100%);
+  -webkit-mask-image: linear-gradient(to right,
+      transparent 0%,
+      black 8%,
+      black 92%,
+      transparent 100%);
+}
+
+/* ============================================================
+   ACCENT HELPERS
+   ============================================================ */
+
+.text-accent {
+  color: var(--color-accent);
+}
+
+.bg-accent {
+  background-color: var(--color-accent);
+}
+
+.border-accent {
+  border-color: var(--color-accent-border);
+}
+
+/* Red letter underline */
+.underline-red {
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent);
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
+}
+
+/* ============================================================
+   NOISE OVERLAY UTILITY
+   ============================================================ */
+.noise-overlay {
+  position: relative;
+}
+
+.noise-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+  pointer-events: none;
+  border-radius: inherit;
+}
+
+/* ============================================================
+   GLASS PANEL — Raycast signature glassmorphism card
+   ============================================================ */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  /* Inset top-edge highlight — Raycast's signature: looks like light
+     catching the top rim of a physical panel */
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.07),
+    0 4px 32px rgba(0, 0, 0, 0.5),
+    0 1px 2px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  position: relative;
+  overflow: hidden;
+}
+
+.glass-panel-lg {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 16px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 24px 80px rgba(0, 0, 0, 0.65),
+    0 2px 4px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  position: relative;
+  overflow: hidden;
+}
+
+/* ============================================================
+   GLOW ORB — radial crimson blob dropped behind sections
+   ============================================================ */
+.glow-orb {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(196, 20, 37, 0.22) 0%,
+    rgba(196, 20, 37, 0.08) 40%,
+    transparent 70%
+  );
+  filter: blur(80px);
+  pointer-events: none;
+  z-index: 0;
+  animation: glow-pulse 6s ease-in-out infinite;
+}
+
+.glow-orb-sm {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(196, 20, 37, 0.14) 0%,
+    transparent 65%
+  );
+  filter: blur(50px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ============================================================
+   LIGHT TRAIL — diagonal crimson beam (hero background)
+   ============================================================ */
+.light-trail {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+  /* Core beam */
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(196, 20, 37, 0.55) 30%,
+    rgba(230, 40, 55, 0.85) 50%,
+    rgba(196, 20, 37, 0.55) 70%,
+    transparent 100%
+  );
+  filter: blur(3px);
+  border-radius: 9999px;
+}
+
+.light-trail-halo {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(196, 20, 37, 0.12) 30%,
+    rgba(196, 20, 37, 0.22) 50%,
+    rgba(196, 20, 37, 0.12) 70%,
+    transparent 100%
+  );
+  filter: blur(32px);
+  border-radius: 9999px;
+}
+
+/* ============================================================
+   KBD — keyboard shortcut key styling
+   ============================================================ */
+.kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-bottom: 2px solid rgba(255, 255, 255, 0.10);
+  border-radius: 5px;
+  padding: 2px 7px;
+  font-size: 11px;
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  color: rgba(255, 255, 255, 0.6);
+  letter-spacing: 0em;
+  user-select: none;
+  white-space: nowrap;
+}
+
+/* ============================================================
+   SECTION ENTRY — generic scroll-triggered fade-up
+   ============================================================ */
+.section-entry {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.section-entry.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ============================================================
+   AVATAR OVERLAP ROW — social proof cluster
+   ============================================================ */
+.avatar-stack {
+  display: flex;
+  align-items: center;
+}
+
+.avatar-stack .avatar-item {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid var(--color-bg);
+  margin-left: -10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff;
+  flex-shrink: 0;
+  transition: margin-left 0.2s ease;
+}
+
+.avatar-stack .avatar-item:first-child {
+  margin-left: 0;
+}
+
+.avatar-stack:hover .avatar-item {
+  margin-left: -4px;
+}
+
+/* ============================================================
+   PROGRESS TAB BAR — auto-cycling tab indicator
+   ============================================================ */
+.tab-progress-bar {
+  height: 1px;
+  background: var(--color-accent);
+  width: 0%;
+  border-radius: 9999px;
+  box-shadow: 0 0 6px rgba(196, 20, 37, 0.6);
+}
+
+.tab-progress-bar.running {
+  animation: tab-progress var(--tab-duration, 4s) linear forwards;
+}
+
+/* ============================================================
+   SWEEP BORDER — shimmer on card hover
+   ============================================================ */
+.sweep-border {
+  background:
+    linear-gradient(90deg,
+      transparent,
+      rgba(255, 255, 255, 0.06) 40%,
+      rgba(255, 255, 255, 0.12) 50%,
+      rgba(255, 255, 255, 0.06) 60%,
+      transparent
+    ) center / 200% auto;
+  transition: background-position 0.4s ease;
+}
+
+.sweep-border:hover {
+  animation: light-sweep 1.2s ease forwards;
+}
+/* ============================================================
+   DASHBOARD KIT — premium layer (selection, focus, scrollbars)
+   ============================================================ */
+
+::selection {
+  background: rgba(229, 72, 77, 0.35);
+  color: #fff;
+}
+
+/* Keyboard focus that actually looks designed */
+:focus-visible {
+  outline: 2px solid rgba(229, 72, 77, 0.55);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* One scrollbar language app-wide */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255,255,255,0.12) transparent;
+}
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.1);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.18); }
+
+/* Glass card system */
+.kit-glass {
+  position: relative;
+  background: linear-gradient(135deg, #0D0D12 0%, #0A0A0F 100%);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 14px;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,0.05),
+    0 8px 32px rgba(0,0,0,0.35);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+.kit-glass:hover {
+  border-color: rgba(255,255,255,0.11);
+}
+
+/* Ghost button hover lift */
+.kit-ghost-btn:hover {
+  background: rgba(255,255,255,0.07) !important;
+  border-color: rgba(255,255,255,0.16) !important;
+  color: rgba(255,255,255,0.85) !important;
+}
+.kit-ghost-btn:active {
+  transform: translateY(1px);
+}
+
+/* Inputs share one focus treatment everywhere */
+input:not([type='checkbox']):not([type='radio']),
+textarea,
+select {
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+input:focus:not([type='checkbox']):not([type='radio']),
+textarea:focus,
+select:focus {
+  box-shadow: 0 0 0 3px rgba(229,72,77,0.08);
+}
+
+/* Number inputs: hide the ugly spinners */
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+input[type='number'] { -moz-appearance: textfield; appearance: textfield; }
+
+/* Respect reduced motion for the whole dashboard layer */
+@media (prefers-reduced-motion: reduce) {
+  .kit-glass, .kit-ghost-btn {
+    transition: none !important;
+    animation: none !important;
+  }
+}

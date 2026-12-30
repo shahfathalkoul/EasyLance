@@ -1,0 +1,4376 @@
+{
+  "nodes": [
+    {
+      "id": "file::sanitize_test",
+      "label": "sanitize.test.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/tests/sanitize.test.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/tests/sanitize.test.ts:1"
+    },
+    {
+      "id": "file::socials_test",
+      "label": "socials.test.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/tests/socials.test.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/tests/socials.test.ts:1"
+    },
+    {
+      "id": "file::scope_test",
+      "label": "scope.test.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/tests/scope.test.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/tests/scope.test.ts:1"
+    },
+    {
+      "id": "file::audit_test",
+      "label": "audit.test.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/tests/audit.test.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/tests/audit.test.ts:1"
+    },
+    {
+      "id": "file::format_test",
+      "label": "format.test.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/tests/format.test.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/tests/format.test.ts:1"
+    },
+    {
+      "id": "file::leads_test",
+      "label": "leads.test.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/tests/leads.test.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/tests/leads.test.ts:1"
+    },
+    {
+      "id": "file::research_test",
+      "label": "research.test.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/tests/research.test.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/tests/research.test.ts:1"
+    },
+    {
+      "id": "file::discovercache_test",
+      "label": "discoverCache.test.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/tests/discoverCache.test.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/tests/discoverCache.test.ts:1"
+    },
+    {
+      "id": "file::memory_test",
+      "label": "memory.test.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/tests/memory.test.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/tests/memory.test.ts:1"
+    },
+    {
+      "id": "file::sse_test",
+      "label": "sse.test.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/tests/sse.test.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/tests/sse.test.ts:1"
+    },
+    {
+      "id": "file::next_env_d",
+      "label": "next-env.d.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/next-env.d.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/next-env.d.ts:1"
+    },
+    {
+      "id": "file::tailwind_config",
+      "label": "tailwind.config.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/tailwind.config.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/tailwind.config.ts:1"
+    },
+    {
+      "id": "file::next_config",
+      "label": "next.config.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/next.config.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/next.config.ts:1"
+    },
+    {
+      "id": "next_config::headers",
+      "label": "headers",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/next.config.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/next.config.ts:66"
+    },
+    {
+      "id": "file::robots",
+      "label": "robots.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/robots.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/robots.ts:1"
+    },
+    {
+      "id": "robots::robots",
+      "label": "robots",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/robots.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/robots.ts:5"
+    },
+    {
+      "id": "file::page",
+      "label": "page.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/page.tsx:1"
+    },
+    {
+      "id": "file::opengraph_image",
+      "label": "opengraph-image.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/opengraph-image.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/opengraph-image.tsx:1"
+    },
+    {
+      "id": "file::sitemap",
+      "label": "sitemap.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/sitemap.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/sitemap.ts:1"
+    },
+    {
+      "id": "sitemap::sitemap",
+      "label": "sitemap",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/sitemap.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/sitemap.ts:6"
+    },
+    {
+      "id": "file::layout",
+      "label": "layout.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/layout.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/layout.tsx:1"
+    },
+    {
+      "id": "file::route",
+      "label": "route.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/services/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/services/route.ts:1"
+    },
+    {
+      "id": "route::callgroq",
+      "label": "callGroq",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/intel/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/intel/route.ts:21"
+    },
+    {
+      "id": "route::post",
+      "label": "POST",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/outreach/linkedin/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/outreach/linkedin/route.ts:8"
+    },
+    {
+      "id": "route::runagent",
+      "label": "runAgent",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/route.ts:17"
+    },
+    {
+      "id": "route::buildbrief",
+      "label": "buildBrief",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/chat/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/chat/route.ts:70"
+    },
+    {
+      "id": "route::sanitizefindings",
+      "label": "sanitizeFindings",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/chat/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/chat/route.ts:90"
+    },
+    {
+      "id": "route::splitsubject",
+      "label": "splitSubject",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/route.ts:107"
+    },
+    {
+      "id": "route::resolveclientid",
+      "label": "resolveClientId",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/route.ts:134"
+    },
+    {
+      "id": "route::buildclientbrief",
+      "label": "buildClientBrief",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/route.ts:59"
+    },
+    {
+      "id": "route::cleanstring",
+      "label": "cleanString",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/clients/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/clients/route.ts:13"
+    },
+    {
+      "id": "route::delete",
+      "label": "DELETE",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/gmail/disconnect/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/gmail/disconnect/route.ts:6"
+    },
+    {
+      "id": "route::get",
+      "label": "GET",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/services/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/services/route.ts:5"
+    },
+    {
+      "id": "route::parsebody",
+      "label": "parseBody",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/settings/smtp/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/settings/smtp/route.ts:41"
+    },
+    {
+      "id": "route::pmap",
+      "label": "pMap",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:42"
+    },
+    {
+      "id": "route::countsocials",
+      "label": "countSocials",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:50"
+    },
+    {
+      "id": "route::isvalidbusinesswebsite",
+      "label": "isValidBusinessWebsite",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:55"
+    },
+    {
+      "id": "route::scrapewebsite",
+      "label": "scrapeWebsite",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:66"
+    },
+    {
+      "id": "route::serpknowledgegraph",
+      "label": "serpKnowledgeGraph",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:173"
+    },
+    {
+      "id": "route::targetedsocialsearch",
+      "label": "targetedSocialSearch",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:238"
+    },
+    {
+      "id": "route::guesshandle",
+      "label": "guessHandle",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:296"
+    },
+    {
+      "id": "route::scrapeaggregator",
+      "label": "scrapeAggregator",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:326"
+    },
+    {
+      "id": "route::enrichplace",
+      "label": "enrichPlace",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:379"
+    },
+    {
+      "id": "route::fetchviaapify",
+      "label": "fetchViaApify",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:490"
+    },
+    {
+      "id": "route::fetchviaserpapi",
+      "label": "fetchViaSerpApi",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:523"
+    },
+    {
+      "id": "route::fetchviagoogleplaces",
+      "label": "fetchViaGooglePlaces",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:540"
+    },
+    {
+      "id": "route::canseecode",
+      "label": "canSeeCode",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/org/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/org/route.ts:42"
+    },
+    {
+      "id": "route::patch",
+      "label": "PATCH",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/notifications/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/notifications/route.ts:39"
+    },
+    {
+      "id": "route::positiveint",
+      "label": "positiveInt",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/notifications/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/notifications/route.ts:10"
+    },
+    {
+      "id": "route::getgroqforindex",
+      "label": "getGroqForIndex",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/outreach/batch/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/outreach/batch/route.ts:25"
+    },
+    {
+      "id": "route::generatepitch",
+      "label": "generatePitch",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/outreach/batch/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/outreach/batch/route.ts:51"
+    },
+    {
+      "id": "route::safeequal",
+      "label": "safeEqual",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/gmail/callback/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/gmail/callback/route.ts:9"
+    },
+    {
+      "id": "route::fail",
+      "label": "fail",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/gmail/callback/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/gmail/callback/route.ts:16"
+    },
+    {
+      "id": "file::manifest",
+      "label": "manifest.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/manifest.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/manifest.ts:1"
+    },
+    {
+      "id": "manifest::manifest",
+      "label": "manifest",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/manifest.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/manifest.ts:3"
+    },
+    {
+      "id": "page::handlesubmit",
+      "label": "handleSubmit",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(auth)/login/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(auth)/login/page.tsx:50"
+    },
+    {
+      "id": "page::e",
+      "label": "e",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(auth)/signup/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(auth)/signup/page.tsx:207"
+    },
+    {
+      "id": "layout::layout",
+      "label": "Layout",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/layout.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/layout.tsx:5"
+    },
+    {
+      "id": "file::loading",
+      "label": "loading.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/loading.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/loading.tsx:1"
+    },
+    {
+      "id": "loading::loading",
+      "label": "Loading",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/loading.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/loading.tsx:3"
+    },
+    {
+      "id": "page::fetchclients",
+      "label": "fetchClients",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/clients/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/clients/page.tsx:53"
+    },
+    {
+      "id": "page::removeclient",
+      "label": "removeClient",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/clients/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/clients/page.tsx:69"
+    },
+    {
+      "id": "page::generatepitch",
+      "label": "generatePitch",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx:358"
+    },
+    {
+      "id": "page::applypreset",
+      "label": "applyPreset",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/settings/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/settings/page.tsx:108"
+    },
+    {
+      "id": "page::savesmtp",
+      "label": "saveSmtp",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/settings/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/settings/page.tsx:114"
+    },
+    {
+      "id": "page::removesmtp",
+      "label": "removeSmtp",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/settings/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/settings/page.tsx:145"
+    },
+    {
+      "id": "page::disconnectgmail",
+      "label": "disconnectGmail",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/settings/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/settings/page.tsx:157"
+    },
+    {
+      "id": "page::ishiddengold",
+      "label": "isHiddenGold",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx:52"
+    },
+    {
+      "id": "page::normalizeclient",
+      "label": "normalizeClient",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx:56"
+    },
+    {
+      "id": "page::handlepitchcomplete",
+      "label": "handlePitchComplete",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx:340"
+    },
+    {
+      "id": "page::savelead",
+      "label": "saveLead",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx:386"
+    },
+    {
+      "id": "page::toggleignorelead",
+      "label": "toggleIgnoreLead",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx:411"
+    },
+    {
+      "id": "page::toggleselect",
+      "label": "toggleSelect",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/outreach/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/outreach/page.tsx:62"
+    },
+    {
+      "id": "page::handlebulkaction",
+      "label": "handleBulkAction",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx:442"
+    },
+    {
+      "id": "page::followupstate",
+      "label": "followUpState",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/deals/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/deals/page.tsx:35"
+    },
+    {
+      "id": "page::savenextaction",
+      "label": "saveNextAction",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/deals/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/deals/page.tsx:192"
+    },
+    {
+      "id": "page::changestage",
+      "label": "changeStage",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/deals/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/deals/page.tsx:214"
+    },
+    {
+      "id": "page::confirmwon",
+      "label": "confirmWon",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/deals/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/deals/page.tsx:225"
+    },
+    {
+      "id": "page::exportcsv",
+      "label": "exportCsv",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/deals/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/deals/page.tsx:263"
+    },
+    {
+      "id": "page::fadeup",
+      "label": "fadeUp",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/dashboard/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/dashboard/page.tsx:49"
+    },
+    {
+      "id": "page::load",
+      "label": "load",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/dashboard/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/dashboard/page.tsx:116"
+    },
+    {
+      "id": "page::formatmoney",
+      "label": "formatMoney",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/team/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/team/page.tsx:44"
+    },
+    {
+      "id": "page::rotateinvite",
+      "label": "rotateInvite",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/team/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/team/page.tsx:94"
+    },
+    {
+      "id": "page::managemember",
+      "label": "manageMember",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/team/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/team/page.tsx:106"
+    },
+    {
+      "id": "page::async",
+      "label": "async",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/outreach/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/outreach/page.tsx:557"
+    },
+    {
+      "id": "layout::dashboardlayout",
+      "label": "DashboardLayout",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/layout.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/layout.tsx:5"
+    },
+    {
+      "id": "page::deletepitch",
+      "label": "deletePitch",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/pitches/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/pitches/page.tsx:187"
+    },
+    {
+      "id": "page::togglechannel",
+      "label": "toggleChannel",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/outreach/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/outreach/page.tsx:70"
+    },
+    {
+      "id": "page::launchcampaign",
+      "label": "launchCampaign",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/outreach/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/outreach/page.tsx:88"
+    },
+    {
+      "id": "page::fallbackmeta",
+      "label": "fallbackMeta",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/page.tsx:31"
+    },
+    {
+      "id": "page::markread",
+      "label": "markRead",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/page.tsx:78"
+    },
+    {
+      "id": "page::markallread",
+      "label": "markAllRead",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/page.tsx:93"
+    },
+    {
+      "id": "page::clearall",
+      "label": "clearAll",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/page.tsx:109"
+    },
+    {
+      "id": "page::home",
+      "label": "Home",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/page.tsx:13"
+    },
+    {
+      "id": "file::auth_config",
+      "label": "auth.config.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.config.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.config.ts:1"
+    },
+    {
+      "id": "auth_config::jwt",
+      "label": "jwt",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.config.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.config.ts:10"
+    },
+    {
+      "id": "auth_config::session",
+      "label": "session",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.config.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.config.ts:17"
+    },
+    {
+      "id": "file::sectionbadge",
+      "label": "SectionBadge.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/SectionBadge.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/SectionBadge.tsx:1"
+    },
+    {
+      "id": "file::world_map",
+      "label": "world-map.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/world-map.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/world-map.tsx:1"
+    },
+    {
+      "id": "world_map::latlngtoxy",
+      "label": "latLngToXY",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/world-map.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/world-map.tsx:19"
+    },
+    {
+      "id": "file::animatedcounter",
+      "label": "AnimatedCounter.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/AnimatedCounter.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/AnimatedCounter.tsx:1"
+    },
+    {
+      "id": "animatedcounter::easeoutquart",
+      "label": "easeOutQuart",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/AnimatedCounter.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/AnimatedCounter.tsx:36"
+    },
+    {
+      "id": "animatedcounter::tick",
+      "label": "tick",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/AnimatedCounter.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/AnimatedCounter.tsx:40"
+    },
+    {
+      "id": "file::terminal",
+      "label": "terminal.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/terminal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/terminal.tsx:1"
+    },
+    {
+      "id": "terminal::playkeystroke",
+      "label": "playKeystroke",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/terminal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/terminal.tsx:45"
+    },
+    {
+      "id": "terminal::typecommand",
+      "label": "typeCommand",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/terminal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/terminal.tsx:59"
+    },
+    {
+      "id": "file::sparkles",
+      "label": "sparkles.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/sparkles.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/sparkles.tsx:1"
+    },
+    {
+      "id": "file::hover_border_gradient",
+      "label": "hover-border-gradient.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/hover-border-gradient.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/hover-border-gradient.tsx:1"
+    },
+    {
+      "id": "hover-border-gradient::rotatedirection",
+      "label": "rotateDirection",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/hover-border-gradient.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/hover-border-gradient.tsx:29"
+    },
+    {
+      "id": "hover_border_gradient::cn",
+      "label": "cn",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/hover-border-gradient.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/hover-border-gradient.tsx:61"
+    },
+    {
+      "id": "file::3d_card",
+      "label": "3d-card.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/3d-card.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/3d-card.tsx:1"
+    },
+    {
+      "id": "3d-card::handlemousemove",
+      "label": "handleMouseMove",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/3d-card.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/3d-card.tsx:29"
+    },
+    {
+      "id": "3d-card::handlemouseenter",
+      "label": "handleMouseEnter",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/3d-card.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/3d-card.tsx:38"
+    },
+    {
+      "id": "3d-card::handlemouseleave",
+      "label": "handleMouseLeave",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/3d-card.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/3d-card.tsx:42"
+    },
+    {
+      "id": "3d-card::usemouseenter",
+      "label": "useMouseEnter",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/3d-card.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/3d-card.tsx:143"
+    },
+    {
+      "id": "file::logo",
+      "label": "Logo.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/Logo.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/Logo.tsx:1"
+    },
+    {
+      "id": "file::wobblecard",
+      "label": "WobbleCard.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/WobbleCard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/WobbleCard.tsx:1"
+    },
+    {
+      "id": "wobblecard::handlemousemove",
+      "label": "handleMouseMove",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/WobbleCard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/WobbleCard.tsx:19"
+    },
+    {
+      "id": "wobblecard::handlemouseleave",
+      "label": "handleMouseLeave",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/WobbleCard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/WobbleCard.tsx:31"
+    },
+    {
+      "id": "file::floating_dock",
+      "label": "floating-dock.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/floating-dock.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/floating-dock.tsx:1"
+    },
+    {
+      "id": "file::resizable_navbar",
+      "label": "resizable-navbar.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/resizable-navbar.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/resizable-navbar.tsx:1"
+    },
+    {
+      "id": "resizable_navbar::navbar",
+      "label": "Navbar",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/resizable-navbar.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/resizable-navbar.tsx:10"
+    },
+    {
+      "id": "resizable_navbar::cn",
+      "label": "cn",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/resizable-navbar.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/resizable-navbar.tsx:26"
+    },
+    {
+      "id": "file::skeleton",
+      "label": "Skeleton.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/Skeleton.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/Skeleton.tsx:1"
+    },
+    {
+      "id": "skeleton::skel",
+      "label": "Skel",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/Skeleton.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/Skeleton.tsx:9"
+    },
+    {
+      "id": "file::encrypted_text",
+      "label": "encrypted-text.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/encrypted-text.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/encrypted-text.tsx:1"
+    },
+    {
+      "id": "file::kit",
+      "label": "kit.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/kit.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/kit.tsx:1"
+    },
+    {
+      "id": "file::workspacecard",
+      "label": "WorkspaceCard.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/settings/WorkspaceCard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/settings/WorkspaceCard.tsx:1"
+    },
+    {
+      "id": "WorkspaceCard::rotate",
+      "label": "rotate",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/settings/WorkspaceCard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/settings/WorkspaceCard.tsx:76"
+    },
+    {
+      "id": "WorkspaceCard::rename",
+      "label": "rename",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/settings/WorkspaceCard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/settings/WorkspaceCard.tsx:88"
+    },
+    {
+      "id": "WorkspaceCard::join",
+      "label": "join",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/settings/WorkspaceCard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/settings/WorkspaceCard.tsx:109"
+    },
+    {
+      "id": "workspacecard::async",
+      "label": "async",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/settings/WorkspaceCard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/settings/WorkspaceCard.tsx:178"
+    },
+    {
+      "id": "file::hero",
+      "label": "Hero.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/Hero.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/Hero.tsx:1"
+    },
+    {
+      "id": "file::pricing",
+      "label": "Pricing.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/Pricing.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/Pricing.tsx:1"
+    },
+    {
+      "id": "file::features",
+      "label": "Features.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/Features.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/Features.tsx:1"
+    },
+    {
+      "id": "file::howitworks",
+      "label": "HowItWorks.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/HowItWorks.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/HowItWorks.tsx:1"
+    },
+    {
+      "id": "howitworks::getaudiocontext",
+      "label": "getAudioContext",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/HowItWorks.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/HowItWorks.tsx:50"
+    },
+    {
+      "id": "howitworks::playkeystroke",
+      "label": "playKeystroke",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/HowItWorks.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/HowItWorks.tsx:62"
+    },
+    {
+      "id": "HowItWorks::resumeaudio",
+      "label": "resumeAudio",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/HowItWorks.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/HowItWorks.tsx:665"
+    },
+    {
+      "id": "HowItWorks::getmockup",
+      "label": "getMockup",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/HowItWorks.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/HowItWorks.tsx:695"
+    },
+    {
+      "id": "file::finalcta",
+      "label": "FinalCTA.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/FinalCTA.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/FinalCTA.tsx:1"
+    },
+    {
+      "id": "file::testimonials",
+      "label": "Testimonials.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/Testimonials.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/Testimonials.tsx:1"
+    },
+    {
+      "id": "file::logomarquee",
+      "label": "LogoMarquee.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/LogoMarquee.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/LogoMarquee.tsx:1"
+    },
+    {
+      "id": "file::globecta",
+      "label": "GlobeCTA.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/GlobeCTA.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/GlobeCTA.tsx:1"
+    },
+    {
+      "id": "file::successnumbers",
+      "label": "SuccessNumbers.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/SuccessNumbers.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/SuccessNumbers.tsx:1"
+    },
+    {
+      "id": "file::animateddashboard",
+      "label": "AnimatedDashboard.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx:1"
+    },
+    {
+      "id": "animateddashboard::kbd",
+      "label": "Kbd",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx:44"
+    },
+    {
+      "id": "AnimatedDashboard::w",
+      "label": "w",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx:233"
+    },
+    {
+      "id": "AnimatedDashboard::mov",
+      "label": "mov",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx:234"
+    },
+    {
+      "id": "AnimatedDashboard::clk",
+      "label": "clk",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx:235"
+    },
+    {
+      "id": "AnimatedDashboard::loop",
+      "label": "loop",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx:237"
+    },
+    {
+      "id": "file::faq",
+      "label": "FAQ.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/FAQ.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/FAQ.tsx:1"
+    },
+    {
+      "id": "FAQ::toggle",
+      "label": "toggle",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/FAQ.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/FAQ.tsx:36"
+    },
+    {
+      "id": "file::problem",
+      "label": "Problem.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/Problem.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/Problem.tsx:1"
+    },
+    {
+      "id": "file::pitchchatmodal",
+      "label": "PitchChatModal.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx:1"
+    },
+    {
+      "id": "PitchChatModal::nextmsg",
+      "label": "nextMsg",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx:51"
+    },
+    {
+      "id": "PitchChatModal::push",
+      "label": "push",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx:89"
+    },
+    {
+      "id": "PitchChatModal::chooseservice",
+      "label": "chooseService",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx:92"
+    },
+    {
+      "id": "PitchChatModal::writepitch",
+      "label": "writePitch",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx:122"
+    },
+    {
+      "id": "pitchchatmodal::async",
+      "label": "async",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx:292"
+    },
+    {
+      "id": "PitchChatModal::sendemail",
+      "label": "sendEmail",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx:430"
+    },
+    {
+      "id": "PitchChatModal::openwhatsapp",
+      "label": "openWhatsApp",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx:446"
+    },
+    {
+      "id": "PitchChatModal::copyopen",
+      "label": "copyOpen",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx:454"
+    },
+    {
+      "id": "file::discoverfilters",
+      "label": "DiscoverFilters.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverFilters.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverFilters.tsx:1"
+    },
+    {
+      "id": "discoverfilters::onkey",
+      "label": "onKey",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverFilters.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverFilters.tsx:48"
+    },
+    {
+      "id": "file::discoverempty",
+      "label": "DiscoverEmpty.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverEmpty.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverEmpty.tsx:1"
+    },
+    {
+      "id": "file::scorering",
+      "label": "ScoreRing.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/ScoreRing.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/ScoreRing.tsx:1"
+    },
+    {
+      "id": "scorering::getscorecolor",
+      "label": "getScoreColor",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/ScoreRing.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/ScoreRing.tsx:10"
+    },
+    {
+      "id": "scorering::getringsize",
+      "label": "getRingSize",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/ScoreRing.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/ScoreRing.tsx:16"
+    },
+    {
+      "id": "file::sourcechip",
+      "label": "SourceChip.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/SourceChip.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/SourceChip.tsx:1"
+    },
+    {
+      "id": "sourcechip::sourcechip",
+      "label": "SourceChip",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/SourceChip.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/SourceChip.tsx:12"
+    },
+    {
+      "id": "file::discoverrow",
+      "label": "DiscoverRow.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx:1"
+    },
+    {
+      "id": "discoverrow::cleanhandletext",
+      "label": "cleanHandleText",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx:38"
+    },
+    {
+      "id": "discoverrow::extracthandle",
+      "label": "extractHandle",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx:47"
+    },
+    {
+      "id": "discoverrow::cleandomain",
+      "label": "cleanDomain",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx:83"
+    },
+    {
+      "id": "discoverrow::shortlocation",
+      "label": "shortLocation",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx:88"
+    },
+    {
+      "id": "discoverrow::extractwadisplay",
+      "label": "extractWaDisplay",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx:116"
+    },
+    {
+      "id": "discoverrow::wahref",
+      "label": "waHref",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx:125"
+    },
+    {
+      "id": "file::discoverloading",
+      "label": "DiscoverLoading.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverLoading.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverLoading.tsx:1"
+    },
+    {
+      "id": "file::bulkactionbar",
+      "label": "BulkActionBar.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/BulkActionBar.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/BulkActionBar.tsx:1"
+    },
+    {
+      "id": "file::gapbadge",
+      "label": "GapBadge.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/GapBadge.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/GapBadge.tsx:1"
+    },
+    {
+      "id": "file::inteldrawer",
+      "label": "IntelDrawer.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/IntelDrawer.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/IntelDrawer.tsx:1"
+    },
+    {
+      "id": "IntelDrawer::handler",
+      "label": "handler",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/IntelDrawer.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/IntelDrawer.tsx:120"
+    },
+    {
+      "id": "file::authrightpanel",
+      "label": "AuthRightPanel.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/auth/AuthRightPanel.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/auth/AuthRightPanel.tsx:1"
+    },
+    {
+      "id": "file::navbar",
+      "label": "Navbar.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Navbar.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Navbar.tsx:1"
+    },
+    {
+      "id": "file::topbar",
+      "label": "TopBar.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/TopBar.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/TopBar.tsx:1"
+    },
+    {
+      "id": "file::container",
+      "label": "Container.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Container.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Container.tsx:1"
+    },
+    {
+      "id": "container::container",
+      "label": "Container",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Container.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Container.tsx:9"
+    },
+    {
+      "id": "file::bottomnav",
+      "label": "BottomNav.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/BottomNav.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/BottomNav.tsx:1"
+    },
+    {
+      "id": "bottomnav::bottomnav",
+      "label": "BottomNav",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/BottomNav.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/BottomNav.tsx:15"
+    },
+    {
+      "id": "file::floatingdock",
+      "label": "FloatingDock.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/FloatingDock.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/FloatingDock.tsx:1"
+    },
+    {
+      "id": "file::footer",
+      "label": "Footer.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Footer.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Footer.tsx:1"
+    },
+    {
+      "id": "file::landingshell",
+      "label": "LandingShell.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/LandingShell.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/LandingShell.tsx:1"
+    },
+    {
+      "id": "landingshell::landingshell",
+      "label": "LandingShell",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/LandingShell.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/LandingShell.tsx:22"
+    },
+    {
+      "id": "file::sidebar",
+      "label": "Sidebar.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Sidebar.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Sidebar.tsx:1"
+    },
+    {
+      "id": "sidebar::handlemouseenter",
+      "label": "handleMouseEnter",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Sidebar.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Sidebar.tsx:152"
+    },
+    {
+      "id": "sidebar::handlemouseleave",
+      "label": "handleMouseLeave",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Sidebar.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Sidebar.tsx:156"
+    },
+    {
+      "id": "file::sendmodal",
+      "label": "SendModal.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx:1"
+    },
+    {
+      "id": "SendModal::copyreliably",
+      "label": "copyReliably",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx:51"
+    },
+    {
+      "id": "SendModal::sendemail",
+      "label": "sendEmail",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx:58"
+    },
+    {
+      "id": "SendModal::openwhatsapp",
+      "label": "openWhatsApp",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx:90"
+    },
+    {
+      "id": "SendModal::openlinkedin",
+      "label": "openLinkedIn",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx:121"
+    },
+    {
+      "id": "SendModal::openinstagram",
+      "label": "openInstagram",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx:151"
+    },
+    {
+      "id": "sendmodal::async",
+      "label": "async",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx:352"
+    },
+    {
+      "id": "file::pitchpreviewpanel",
+      "label": "PitchPreviewPanel.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/PitchPreviewPanel.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/PitchPreviewPanel.tsx:1"
+    },
+    {
+      "id": "pitchpreviewpanel::timeago",
+      "label": "timeAgo",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/PitchPreviewPanel.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/PitchPreviewPanel.tsx:32"
+    },
+    {
+      "id": "PitchPreviewPanel::copycontent",
+      "label": "copyContent",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/PitchPreviewPanel.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/PitchPreviewPanel.tsx:50"
+    },
+    {
+      "id": "file::freelancercharacter",
+      "label": "FreelancerCharacter.tsx",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/anime/FreelancerCharacter.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/anime/FreelancerCharacter.tsx:1"
+    },
+    {
+      "id": "freelancercharacter::starshape",
+      "label": "StarShape",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/anime/FreelancerCharacter.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/anime/FreelancerCharacter.tsx:20"
+    },
+    {
+      "id": "freelancercharacter::getspeechindex",
+      "label": "getSpeechIndex",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/anime/FreelancerCharacter.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/anime/FreelancerCharacter.tsx:39"
+    },
+    {
+      "id": "file::usediscoverkeyboard",
+      "label": "useDiscoverKeyboard.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/hooks/useDiscoverKeyboard.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/hooks/useDiscoverKeyboard.ts:1"
+    },
+    {
+      "id": "usediscoverkeyboard::istypingcontext",
+      "label": "isTypingContext",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/hooks/useDiscoverKeyboard.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/hooks/useDiscoverKeyboard.ts:5"
+    },
+    {
+      "id": "usediscoverkeyboard::usediscoverkeyboard",
+      "label": "useDiscoverKeyboard",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/hooks/useDiscoverKeyboard.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/hooks/useDiscoverKeyboard.ts:25"
+    },
+    {
+      "id": "file::proxy",
+      "label": "proxy.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/proxy.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/proxy.ts:1"
+    },
+    {
+      "id": "file::mailer",
+      "label": "mailer.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/mailer.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/mailer.ts:1"
+    },
+    {
+      "id": "mailer::resolvemailer",
+      "label": "resolveMailer",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/mailer.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/mailer.ts:55"
+    },
+    {
+      "id": "file::scope",
+      "label": "scope.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/scope.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/scope.ts:1"
+    },
+    {
+      "id": "scope::seatlimitfor",
+      "label": "seatLimitFor",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/scope.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/scope.ts:38"
+    },
+    {
+      "id": "scope::ensuresessionscope",
+      "label": "ensureSessionScope",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/scope.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/scope.ts:51"
+    },
+    {
+      "id": "scope::canmanagemembers",
+      "label": "canManageMembers",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/scope.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/scope.ts:122"
+    },
+    {
+      "id": "file::sanitize",
+      "label": "sanitize.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/sanitize.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/sanitize.ts:1"
+    },
+    {
+      "id": "sanitize::pick",
+      "label": "pick",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/sanitize.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/sanitize.ts:19"
+    },
+    {
+      "id": "file::smtp",
+      "label": "smtp.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:1"
+    },
+    {
+      "id": "smtp::getusersmtpconfig",
+      "label": "getUserSmtpConfig",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:52"
+    },
+    {
+      "id": "smtp::smtperror",
+      "label": "SmtpError",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:94"
+    },
+    {
+      "id": "smtp::smtpconnection",
+      "label": "SmtpConnection",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:100"
+    },
+    {
+      "id": "smtp::smtpconnection::constructor",
+      "label": ".constructor",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:106"
+    },
+    {
+      "id": "smtp::smtpconnection::bind",
+      "label": ".bind",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:115"
+    },
+    {
+      "id": "smtp::smtpconnection::fail",
+      "label": ".fail",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:136"
+    },
+    {
+      "id": "smtp::smtpconnection::replyend",
+      "label": ".replyEnd",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:150"
+    },
+    {
+      "id": "smtp::smtpconnection::drain",
+      "label": ".drain",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:161"
+    },
+    {
+      "id": "smtp::smtpconnection::readreply",
+      "label": ".readReply",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:171"
+    },
+    {
+      "id": "smtp::smtpconnection::write",
+      "label": ".write",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:188"
+    },
+    {
+      "id": "smtp::smtpconnection::command",
+      "label": ".command",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:194"
+    },
+    {
+      "id": "smtp::smtpconnection::socket",
+      "label": ".socket",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:199"
+    },
+    {
+      "id": "smtp::smtpconnection::close",
+      "label": ".close",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:204"
+    },
+    {
+      "id": "smtp::parsereply",
+      "label": "parseReply",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:212"
+    },
+    {
+      "id": "smtp::demand",
+      "label": "demand",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:220"
+    },
+    {
+      "id": "smtp::tcpconnect",
+      "label": "tcpConnect",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:225"
+    },
+    {
+      "id": "smtp::starttls",
+      "label": "startTls",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:256"
+    },
+    {
+      "id": "smtp::parseextensions",
+      "label": "parseExtensions",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:284"
+    },
+    {
+      "id": "smtp::open",
+      "label": "open",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:298"
+    },
+    {
+      "id": "smtp::authenticate",
+      "label": "authenticate",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:336"
+    },
+    {
+      "id": "smtp::dotstuff",
+      "label": "dotStuff",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:373"
+    },
+    {
+      "id": "smtp::transmit",
+      "label": "transmit",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:379"
+    },
+    {
+      "id": "smtp::verifysmtp",
+      "label": "verifySmtp",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:415"
+    },
+    {
+      "id": "smtp::sendviasmtp",
+      "label": "sendViaSmtp",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:429"
+    },
+    {
+      "id": "smtp::usermessage",
+      "label": "userMessage",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:470"
+    },
+    {
+      "id": "file::csv",
+      "label": "csv.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/csv.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/csv.ts:1"
+    },
+    {
+      "id": "csv::escapecell",
+      "label": "escapeCell",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/csv.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/csv.ts:5"
+    },
+    {
+      "id": "csv::downloadcsv",
+      "label": "downloadCsv",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/csv.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/csv.ts:13"
+    },
+    {
+      "id": "csv::todaystamp",
+      "label": "todayStamp",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/csv.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/csv.ts:33"
+    },
+    {
+      "id": "file::socials",
+      "label": "socials.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/socials.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/socials.ts:1"
+    },
+    {
+      "id": "socials::instagramprofileurl",
+      "label": "instagramProfileUrl",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/socials.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/socials.ts:10"
+    },
+    {
+      "id": "socials::linkedinprofileurl",
+      "label": "linkedinProfileUrl",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/socials.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/socials.ts:21"
+    },
+    {
+      "id": "file::utils",
+      "label": "utils.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/utils.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/utils.ts:1"
+    },
+    {
+      "id": "utils::cn",
+      "label": "cn",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/utils.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/utils.ts:4"
+    },
+    {
+      "id": "file::leads",
+      "label": "leads.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/leads.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/leads.ts:1"
+    },
+    {
+      "id": "leads::getcontactability",
+      "label": "getContactability",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/leads.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/leads.ts:19"
+    },
+    {
+      "id": "file::gmail",
+      "label": "gmail.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:1"
+    },
+    {
+      "id": "gmail::getgmailtokens",
+      "label": "getGmailTokens",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:23"
+    },
+    {
+      "id": "gmail::getfreshaccesstoken",
+      "label": "getFreshAccessToken",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:46"
+    },
+    {
+      "id": "gmail::sanitizeheader",
+      "label": "sanitizeHeader",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:104"
+    },
+    {
+      "id": "gmail::sanitizeaddress",
+      "label": "sanitizeAddress",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:119"
+    },
+    {
+      "id": "gmail::isvalidemail",
+      "label": "isValidEmail",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:129"
+    },
+    {
+      "id": "gmail::encodeheaderword",
+      "label": "encodeHeaderWord",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:141"
+    },
+    {
+      "id": "gmail::hasnonascii",
+      "label": "hasNonAscii",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:167"
+    },
+    {
+      "id": "gmail::headertext",
+      "label": "headerText",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:176"
+    },
+    {
+      "id": "gmail::displayname",
+      "label": "displayName",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:186"
+    },
+    {
+      "id": "gmail::base64part",
+      "label": "base64Part",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:202"
+    },
+    {
+      "id": "gmail::buildmimemessage",
+      "label": "buildMimeMessage",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:220"
+    },
+    {
+      "id": "gmail::buildrawemail",
+      "label": "buildRawEmail",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:261"
+    },
+    {
+      "id": "gmail::sendviagmail",
+      "label": "sendViaGmail",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:277"
+    },
+    {
+      "id": "gmail::escapehtml",
+      "label": "escapeHtml",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:308"
+    },
+    {
+      "id": "gmail::pitchtohtml",
+      "label": "pitchToHtml",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:318"
+    },
+    {
+      "id": "file::pitch",
+      "label": "Pitch.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/Pitch.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/Pitch.ts:1"
+    },
+    {
+      "id": "pitch::ispitchstatus",
+      "label": "isPitchStatus",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/Pitch.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/Pitch.ts:11"
+    },
+    {
+      "id": "file::deal",
+      "label": "Deal.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/Deal.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/Deal.ts:1"
+    },
+    {
+      "id": "file::client",
+      "label": "Client.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/Client.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/Client.ts:1"
+    },
+    {
+      "id": "file::notification",
+      "label": "Notification.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/Notification.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/Notification.ts:1"
+    },
+    {
+      "id": "file::discovercache",
+      "label": "DiscoverCache.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/DiscoverCache.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/DiscoverCache.ts:1"
+    },
+    {
+      "id": "file::organization",
+      "label": "Organization.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/Organization.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/Organization.ts:1"
+    },
+    {
+      "id": "organization::generateinvitecode",
+      "label": "generateInviteCode",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/Organization.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/Organization.ts:28"
+    },
+    {
+      "id": "file::user",
+      "label": "User.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/User.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/User.ts:1"
+    },
+    {
+      "id": "file::groq",
+      "label": "groq.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/groq.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/groq.ts:1"
+    },
+    {
+      "id": "groq::ismodelunavailableerror",
+      "label": "isModelUnavailableError",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/groq.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/groq.ts:46"
+    },
+    {
+      "id": "file::sse",
+      "label": "sse.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/sse.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/sse.ts:1"
+    },
+    {
+      "id": "sse::extractsseevents",
+      "label": "extractSseEvents",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/sse.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/sse.ts:10"
+    },
+    {
+      "id": "file::format",
+      "label": "format.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/format.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/format.ts:1"
+    },
+    {
+      "id": "format::dayssince",
+      "label": "daysSince",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/format.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/format.ts:4"
+    },
+    {
+      "id": "format::timeago",
+      "label": "timeAgo",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/format.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/format.ts:14"
+    },
+    {
+      "id": "format::formatcurrency",
+      "label": "formatCurrency",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/format.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/format.ts:27"
+    },
+    {
+      "id": "file::handoff",
+      "label": "handoff.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/handoff.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/handoff.ts:1"
+    },
+    {
+      "id": "handoff::copytext",
+      "label": "copyText",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/handoff.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/handoff.ts:16"
+    },
+    {
+      "id": "handoff::claimpopup",
+      "label": "claimPopup",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/handoff.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/handoff.ts:48"
+    },
+    {
+      "id": "handoff::navigatepopup",
+      "label": "navigatePopup",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/handoff.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/handoff.ts:58"
+    },
+    {
+      "id": "file::memory",
+      "label": "memory.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/memory.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/memory.ts:1"
+    },
+    {
+      "id": "memory::scorememory",
+      "label": "scoreMemory",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/memory.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/memory.ts:45"
+    },
+    {
+      "id": "memory::findsimilarpitches",
+      "label": "findSimilarPitches",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/memory.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/memory.ts:56"
+    },
+    {
+      "id": "memory::formatmemoryblock",
+      "label": "formatMemoryBlock",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/memory.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/memory.ts:138"
+    },
+    {
+      "id": "file::research",
+      "label": "research.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts:1"
+    },
+    {
+      "id": "research::absoluteurl",
+      "label": "absoluteUrl",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts:33"
+    },
+    {
+      "id": "research::extractsitesignals",
+      "label": "extractSiteSignals",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts:44"
+    },
+    {
+      "id": "research::researchwebsite",
+      "label": "researchWebsite",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts:89"
+    },
+    {
+      "id": "research::derivesiteflaws",
+      "label": "deriveSiteFlaws",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts:165"
+    },
+    {
+      "id": "research::formatsiteflaws",
+      "label": "formatSiteFlaws",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts:283"
+    },
+    {
+      "id": "research::formatsiteresearch",
+      "label": "formatSiteResearch",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts:294"
+    },
+    {
+      "id": "file::audit",
+      "label": "audit.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/audit.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/audit.ts:1"
+    },
+    {
+      "id": "audit::detectflaws",
+      "label": "detectFlaws",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/audit.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/audit.ts:32"
+    },
+    {
+      "id": "audit::runaudit",
+      "label": "runAudit",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/audit.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/audit.ts:134"
+    },
+    {
+      "id": "audit::formatauditforprompt",
+      "label": "formatAuditForPrompt",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/audit.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/audit.ts:147"
+    },
+    {
+      "id": "audit::derivesiteflaws",
+      "label": "deriveSiteFlaws",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/audit.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/audit.ts:172"
+    },
+    {
+      "id": "audit::formatsiteflaws",
+      "label": "formatSiteFlaws",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/audit.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/audit.ts:194"
+    },
+    {
+      "id": "file::encryption",
+      "label": "encryption.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/encryption.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/encryption.ts:1"
+    },
+    {
+      "id": "encryption::getkey",
+      "label": "getKey",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/encryption.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/encryption.ts:33"
+    },
+    {
+      "id": "encryption::encrypt",
+      "label": "encrypt",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/encryption.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/encryption.ts:45"
+    },
+    {
+      "id": "encryption::decrypt",
+      "label": "decrypt",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/encryption.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/encryption.ts:58"
+    },
+    {
+      "id": "encryption::islegacyciphertext",
+      "label": "isLegacyCiphertext",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/encryption.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/encryption.ts:88"
+    },
+    {
+      "id": "file::services",
+      "label": "services.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/services.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/services.ts:1"
+    },
+    {
+      "id": "services::findservice",
+      "label": "findService",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/services.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/services.ts:68"
+    },
+    {
+      "id": "services::getservice",
+      "label": "getService",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/services.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/services.ts:74"
+    },
+    {
+      "id": "file::db",
+      "label": "db.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/db.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/db.ts:1"
+    },
+    {
+      "id": "db::dbconnect",
+      "label": "dbConnect",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/db.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/db.ts:36"
+    },
+    {
+      "id": "file::auth",
+      "label": "auth.ts",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts:1"
+    },
+    {
+      "id": "auth::findbyemail",
+      "label": "findByEmail",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts:37"
+    },
+    {
+      "id": "auth::resolveuser",
+      "label": "resolveUser",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts:42"
+    },
+    {
+      "id": "auth::authorize",
+      "label": "authorize",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts:88"
+    },
+    {
+      "id": "auth::signin",
+      "label": "signIn",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts:117"
+    },
+    {
+      "id": "auth::jwt",
+      "label": "jwt",
+      "fileType": "code",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts:125"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file::next_config",
+      "target": "next_config::headers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/next.config.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/next.config.ts:66",
+      "weight": 1
+    },
+    {
+      "source": "file::robots",
+      "target": "robots::robots",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/robots.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/robots.ts:5",
+      "weight": 1
+    },
+    {
+      "source": "file::sitemap",
+      "target": "sitemap::sitemap",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/sitemap.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/sitemap.ts:6",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::callgroq",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/intel/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/intel/route.ts:21",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::post",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/intel/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/intel/route.ts:54",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::runagent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/chat/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/chat/route.ts:31",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::buildbrief",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/chat/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/chat/route.ts:70",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::sanitizefindings",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/chat/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/chat/route.ts:90",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::splitsubject",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/chat/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/chat/route.ts:106",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::resolveclientid",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/chat/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/chat/route.ts:116",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::buildclientbrief",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitch/route.ts:59",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::cleanstring",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/clients/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/clients/route.ts:13",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::delete",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/clients/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/clients/route.ts:104",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::get",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/clients/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/clients/route.ts:127",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::parsebody",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/settings/smtp/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/settings/smtp/route.ts:41",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::pmap",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:42",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::countsocials",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:50",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::isvalidbusinesswebsite",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:55",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::scrapewebsite",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:66",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::serpknowledgegraph",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:173",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::targetedsocialsearch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:238",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::guesshandle",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:296",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::scrapeaggregator",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:326",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::enrichplace",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:379",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::fetchviaapify",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:490",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::fetchviaserpapi",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:523",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::fetchviagoogleplaces",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/discover/route.ts:540",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::canseecode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/org/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/org/route.ts:42",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::patch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/org/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/org/route.ts:47",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::positiveint",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitches/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/pitches/route.ts:18",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::getgroqforindex",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/outreach/batch/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/outreach/batch/route.ts:25",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::generatepitch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/outreach/batch/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/outreach/batch/route.ts:51",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::safeequal",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/gmail/callback/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/gmail/callback/route.ts:9",
+      "weight": 1
+    },
+    {
+      "source": "file::route",
+      "target": "route::fail",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/gmail/callback/route.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/api/gmail/callback/route.ts:16",
+      "weight": 1
+    },
+    {
+      "source": "file::manifest",
+      "target": "manifest::manifest",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/manifest.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/manifest.ts:3",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::handlesubmit",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(auth)/signup/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(auth)/signup/page.tsx:29",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::e",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(auth)/signup/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(auth)/signup/page.tsx:207",
+      "weight": 1
+    },
+    {
+      "source": "file::layout",
+      "target": "layout::layout",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/clients/layout.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/clients/layout.tsx:5",
+      "weight": 1
+    },
+    {
+      "source": "file::loading",
+      "target": "loading::loading",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/clients/loading.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/clients/loading.tsx:3",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::fetchclients",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/clients/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/clients/page.tsx:53",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::removeclient",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/clients/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/clients/page.tsx:69",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::generatepitch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/clients/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/clients/page.tsx:85",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::applypreset",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/settings/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/settings/page.tsx:108",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::savesmtp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/settings/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/settings/page.tsx:114",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::removesmtp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/settings/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/settings/page.tsx:145",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::disconnectgmail",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/settings/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/settings/page.tsx:157",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::ishiddengold",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx:52",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::normalizeclient",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx:56",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::handlepitchcomplete",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx:340",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::savelead",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx:386",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::toggleignorelead",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx:411",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::toggleselect",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx:432",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::handlebulkaction",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/discover/page.tsx:442",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::followupstate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/deals/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/deals/page.tsx:35",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::savenextaction",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/deals/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/deals/page.tsx:192",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::changestage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/deals/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/deals/page.tsx:214",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::confirmwon",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/deals/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/deals/page.tsx:225",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::exportcsv",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/deals/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/deals/page.tsx:263",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::fadeup",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/dashboard/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/dashboard/page.tsx:49",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::load",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/dashboard/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/dashboard/page.tsx:116",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::formatmoney",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/team/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/team/page.tsx:44",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::rotateinvite",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/team/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/team/page.tsx:94",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::managemember",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/team/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/team/page.tsx:106",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::async",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/team/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/team/page.tsx:182",
+      "weight": 1
+    },
+    {
+      "source": "file::layout",
+      "target": "layout::dashboardlayout",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/layout.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/layout.tsx:5",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::deletepitch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/pitches/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/pitches/page.tsx:187",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::togglechannel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/outreach/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/outreach/page.tsx:70",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::launchcampaign",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/outreach/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/outreach/page.tsx:88",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::fallbackmeta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/page.tsx:31",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::markread",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/page.tsx:78",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::markallread",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/page.tsx:93",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::clearall",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/(dashboard)/notifications/page.tsx:109",
+      "weight": 1
+    },
+    {
+      "source": "file::page",
+      "target": "page::home",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/page.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/app/page.tsx:13",
+      "weight": 1
+    },
+    {
+      "source": "file::auth_config",
+      "target": "auth_config::jwt",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.config.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.config.ts:10",
+      "weight": 1
+    },
+    {
+      "source": "file::auth_config",
+      "target": "auth_config::session",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.config.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.config.ts:17",
+      "weight": 1
+    },
+    {
+      "source": "file::world_map",
+      "target": "world_map::latlngtoxy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/world-map.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/world-map.tsx:19",
+      "weight": 1
+    },
+    {
+      "source": "file::animatedcounter",
+      "target": "animatedcounter::easeoutquart",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/AnimatedCounter.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/AnimatedCounter.tsx:36",
+      "weight": 1
+    },
+    {
+      "source": "file::animatedcounter",
+      "target": "animatedcounter::tick",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/AnimatedCounter.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/AnimatedCounter.tsx:40",
+      "weight": 1
+    },
+    {
+      "source": "file::terminal",
+      "target": "terminal::playkeystroke",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/terminal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/terminal.tsx:45",
+      "weight": 1
+    },
+    {
+      "source": "file::terminal",
+      "target": "terminal::typecommand",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/terminal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/terminal.tsx:59",
+      "weight": 1
+    },
+    {
+      "source": "file::hover_border_gradient",
+      "target": "hover-border-gradient::rotatedirection",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/hover-border-gradient.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/hover-border-gradient.tsx:29",
+      "weight": 1
+    },
+    {
+      "source": "file::hover_border_gradient",
+      "target": "hover_border_gradient::cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/hover-border-gradient.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/hover-border-gradient.tsx:61",
+      "weight": 1
+    },
+    {
+      "source": "file::3d_card",
+      "target": "3d-card::handlemousemove",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/3d-card.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/3d-card.tsx:29",
+      "weight": 1
+    },
+    {
+      "source": "file::3d_card",
+      "target": "3d-card::handlemouseenter",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/3d-card.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/3d-card.tsx:38",
+      "weight": 1
+    },
+    {
+      "source": "file::3d_card",
+      "target": "3d-card::handlemouseleave",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/3d-card.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/3d-card.tsx:42",
+      "weight": 1
+    },
+    {
+      "source": "file::3d_card",
+      "target": "3d-card::usemouseenter",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/3d-card.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/3d-card.tsx:143",
+      "weight": 1
+    },
+    {
+      "source": "file::wobblecard",
+      "target": "wobblecard::handlemousemove",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/WobbleCard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/WobbleCard.tsx:19",
+      "weight": 1
+    },
+    {
+      "source": "file::wobblecard",
+      "target": "wobblecard::handlemouseleave",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/WobbleCard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/WobbleCard.tsx:31",
+      "weight": 1
+    },
+    {
+      "source": "file::resizable_navbar",
+      "target": "resizable_navbar::navbar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/resizable-navbar.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/resizable-navbar.tsx:10",
+      "weight": 1
+    },
+    {
+      "source": "file::resizable_navbar",
+      "target": "resizable_navbar::cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/resizable-navbar.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/resizable-navbar.tsx:26",
+      "weight": 1
+    },
+    {
+      "source": "file::skeleton",
+      "target": "skeleton::skel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/Skeleton.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/ui/Skeleton.tsx:9",
+      "weight": 1
+    },
+    {
+      "source": "file::workspacecard",
+      "target": "WorkspaceCard::rotate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/settings/WorkspaceCard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/settings/WorkspaceCard.tsx:76",
+      "weight": 1
+    },
+    {
+      "source": "file::workspacecard",
+      "target": "WorkspaceCard::rename",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/settings/WorkspaceCard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/settings/WorkspaceCard.tsx:88",
+      "weight": 1
+    },
+    {
+      "source": "file::workspacecard",
+      "target": "WorkspaceCard::join",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/settings/WorkspaceCard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/settings/WorkspaceCard.tsx:109",
+      "weight": 1
+    },
+    {
+      "source": "file::workspacecard",
+      "target": "workspacecard::async",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/settings/WorkspaceCard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/settings/WorkspaceCard.tsx:178",
+      "weight": 1
+    },
+    {
+      "source": "file::howitworks",
+      "target": "howitworks::getaudiocontext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/HowItWorks.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/HowItWorks.tsx:50",
+      "weight": 1
+    },
+    {
+      "source": "file::howitworks",
+      "target": "howitworks::playkeystroke",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/HowItWorks.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/HowItWorks.tsx:62",
+      "weight": 1
+    },
+    {
+      "source": "file::howitworks",
+      "target": "HowItWorks::resumeaudio",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/HowItWorks.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/HowItWorks.tsx:665",
+      "weight": 1
+    },
+    {
+      "source": "file::howitworks",
+      "target": "HowItWorks::getmockup",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/HowItWorks.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/HowItWorks.tsx:695",
+      "weight": 1
+    },
+    {
+      "source": "file::animateddashboard",
+      "target": "animateddashboard::kbd",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx:44",
+      "weight": 1
+    },
+    {
+      "source": "file::animateddashboard",
+      "target": "AnimatedDashboard::w",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx:233",
+      "weight": 1
+    },
+    {
+      "source": "file::animateddashboard",
+      "target": "AnimatedDashboard::mov",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx:234",
+      "weight": 1
+    },
+    {
+      "source": "file::animateddashboard",
+      "target": "AnimatedDashboard::clk",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx:235",
+      "weight": 1
+    },
+    {
+      "source": "file::animateddashboard",
+      "target": "AnimatedDashboard::loop",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/AnimatedDashboard.tsx:237",
+      "weight": 1
+    },
+    {
+      "source": "file::faq",
+      "target": "FAQ::toggle",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/FAQ.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/sections/FAQ.tsx:36",
+      "weight": 1
+    },
+    {
+      "source": "file::pitchchatmodal",
+      "target": "PitchChatModal::nextmsg",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx:51",
+      "weight": 1
+    },
+    {
+      "source": "file::pitchchatmodal",
+      "target": "PitchChatModal::push",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx:89",
+      "weight": 1
+    },
+    {
+      "source": "file::pitchchatmodal",
+      "target": "PitchChatModal::chooseservice",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx:92",
+      "weight": 1
+    },
+    {
+      "source": "file::pitchchatmodal",
+      "target": "PitchChatModal::writepitch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx:122",
+      "weight": 1
+    },
+    {
+      "source": "file::pitchchatmodal",
+      "target": "pitchchatmodal::async",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx:292",
+      "weight": 1
+    },
+    {
+      "source": "file::pitchchatmodal",
+      "target": "PitchChatModal::sendemail",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx:430",
+      "weight": 1
+    },
+    {
+      "source": "file::pitchchatmodal",
+      "target": "PitchChatModal::openwhatsapp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx:446",
+      "weight": 1
+    },
+    {
+      "source": "file::pitchchatmodal",
+      "target": "PitchChatModal::copyopen",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/PitchChatModal.tsx:454",
+      "weight": 1
+    },
+    {
+      "source": "file::discoverfilters",
+      "target": "discoverfilters::onkey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverFilters.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverFilters.tsx:48",
+      "weight": 1
+    },
+    {
+      "source": "file::scorering",
+      "target": "scorering::getscorecolor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/ScoreRing.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/ScoreRing.tsx:10",
+      "weight": 1
+    },
+    {
+      "source": "file::scorering",
+      "target": "scorering::getringsize",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/ScoreRing.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/ScoreRing.tsx:16",
+      "weight": 1
+    },
+    {
+      "source": "file::sourcechip",
+      "target": "sourcechip::sourcechip",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/SourceChip.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/SourceChip.tsx:12",
+      "weight": 1
+    },
+    {
+      "source": "file::discoverrow",
+      "target": "discoverrow::cleanhandletext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx:38",
+      "weight": 1
+    },
+    {
+      "source": "file::discoverrow",
+      "target": "discoverrow::extracthandle",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx:47",
+      "weight": 1
+    },
+    {
+      "source": "file::discoverrow",
+      "target": "discoverrow::cleandomain",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx:83",
+      "weight": 1
+    },
+    {
+      "source": "file::discoverrow",
+      "target": "discoverrow::shortlocation",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx:88",
+      "weight": 1
+    },
+    {
+      "source": "file::discoverrow",
+      "target": "discoverrow::extractwadisplay",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx:116",
+      "weight": 1
+    },
+    {
+      "source": "file::discoverrow",
+      "target": "discoverrow::wahref",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/DiscoverRow.tsx:125",
+      "weight": 1
+    },
+    {
+      "source": "file::inteldrawer",
+      "target": "IntelDrawer::handler",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/IntelDrawer.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/discover/IntelDrawer.tsx:120",
+      "weight": 1
+    },
+    {
+      "source": "file::container",
+      "target": "container::container",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Container.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Container.tsx:9",
+      "weight": 1
+    },
+    {
+      "source": "file::bottomnav",
+      "target": "bottomnav::bottomnav",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/BottomNav.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/BottomNav.tsx:15",
+      "weight": 1
+    },
+    {
+      "source": "file::landingshell",
+      "target": "landingshell::landingshell",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/LandingShell.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/LandingShell.tsx:22",
+      "weight": 1
+    },
+    {
+      "source": "file::sidebar",
+      "target": "sidebar::handlemouseenter",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Sidebar.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Sidebar.tsx:152",
+      "weight": 1
+    },
+    {
+      "source": "file::sidebar",
+      "target": "sidebar::handlemouseleave",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Sidebar.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/layout/Sidebar.tsx:156",
+      "weight": 1
+    },
+    {
+      "source": "file::sendmodal",
+      "target": "SendModal::copyreliably",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx:51",
+      "weight": 1
+    },
+    {
+      "source": "file::sendmodal",
+      "target": "SendModal::sendemail",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx:58",
+      "weight": 1
+    },
+    {
+      "source": "file::sendmodal",
+      "target": "SendModal::openwhatsapp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx:90",
+      "weight": 1
+    },
+    {
+      "source": "file::sendmodal",
+      "target": "SendModal::openlinkedin",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx:121",
+      "weight": 1
+    },
+    {
+      "source": "file::sendmodal",
+      "target": "SendModal::openinstagram",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx:151",
+      "weight": 1
+    },
+    {
+      "source": "file::sendmodal",
+      "target": "sendmodal::async",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/SendModal.tsx:352",
+      "weight": 1
+    },
+    {
+      "source": "file::pitchpreviewpanel",
+      "target": "pitchpreviewpanel::timeago",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/PitchPreviewPanel.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/PitchPreviewPanel.tsx:32",
+      "weight": 1
+    },
+    {
+      "source": "file::pitchpreviewpanel",
+      "target": "PitchPreviewPanel::copycontent",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/PitchPreviewPanel.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/pitches/PitchPreviewPanel.tsx:50",
+      "weight": 1
+    },
+    {
+      "source": "file::freelancercharacter",
+      "target": "freelancercharacter::starshape",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/anime/FreelancerCharacter.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/anime/FreelancerCharacter.tsx:20",
+      "weight": 1
+    },
+    {
+      "source": "file::freelancercharacter",
+      "target": "freelancercharacter::getspeechindex",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/anime/FreelancerCharacter.tsx",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/components/anime/FreelancerCharacter.tsx:39",
+      "weight": 1
+    },
+    {
+      "source": "file::usediscoverkeyboard",
+      "target": "usediscoverkeyboard::istypingcontext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/hooks/useDiscoverKeyboard.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/hooks/useDiscoverKeyboard.ts:5",
+      "weight": 1
+    },
+    {
+      "source": "file::usediscoverkeyboard",
+      "target": "usediscoverkeyboard::usediscoverkeyboard",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/hooks/useDiscoverKeyboard.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/hooks/useDiscoverKeyboard.ts:25",
+      "weight": 1
+    },
+    {
+      "source": "file::mailer",
+      "target": "mailer::resolvemailer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/mailer.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/mailer.ts:55",
+      "weight": 1
+    },
+    {
+      "source": "file::scope",
+      "target": "scope::seatlimitfor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/scope.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/scope.ts:38",
+      "weight": 1
+    },
+    {
+      "source": "file::scope",
+      "target": "scope::ensuresessionscope",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/scope.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/scope.ts:51",
+      "weight": 1
+    },
+    {
+      "source": "file::scope",
+      "target": "scope::canmanagemembers",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/scope.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/scope.ts:122",
+      "weight": 1
+    },
+    {
+      "source": "file::sanitize",
+      "target": "sanitize::pick",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/sanitize.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/sanitize.ts:19",
+      "weight": 1
+    },
+    {
+      "source": "file::smtp",
+      "target": "smtp::getusersmtpconfig",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:52",
+      "weight": 1
+    },
+    {
+      "source": "file::smtp",
+      "target": "smtp::smtperror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:94",
+      "weight": 1
+    },
+    {
+      "source": "file::smtp",
+      "target": "smtp::smtpconnection",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:100",
+      "weight": 1
+    },
+    {
+      "source": "smtp::smtpconnection",
+      "target": "smtp::smtpconnection::constructor",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:106",
+      "weight": 1
+    },
+    {
+      "source": "smtp::smtpconnection",
+      "target": "smtp::smtpconnection::bind",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:115",
+      "weight": 1
+    },
+    {
+      "source": "smtp::smtpconnection",
+      "target": "smtp::smtpconnection::fail",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:136",
+      "weight": 1
+    },
+    {
+      "source": "smtp::smtpconnection",
+      "target": "smtp::smtpconnection::replyend",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:150",
+      "weight": 1
+    },
+    {
+      "source": "smtp::smtpconnection",
+      "target": "smtp::smtpconnection::drain",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:161",
+      "weight": 1
+    },
+    {
+      "source": "smtp::smtpconnection",
+      "target": "smtp::smtpconnection::readreply",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:171",
+      "weight": 1
+    },
+    {
+      "source": "smtp::smtpconnection",
+      "target": "smtp::smtpconnection::write",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:188",
+      "weight": 1
+    },
+    {
+      "source": "smtp::smtpconnection",
+      "target": "smtp::smtpconnection::command",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:194",
+      "weight": 1
+    },
+    {
+      "source": "smtp::smtpconnection",
+      "target": "smtp::smtpconnection::socket",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:199",
+      "weight": 1
+    },
+    {
+      "source": "smtp::smtpconnection",
+      "target": "smtp::smtpconnection::close",
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:204",
+      "weight": 1
+    },
+    {
+      "source": "file::smtp",
+      "target": "smtp::parsereply",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:212",
+      "weight": 1
+    },
+    {
+      "source": "file::smtp",
+      "target": "smtp::demand",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:220",
+      "weight": 1
+    },
+    {
+      "source": "file::smtp",
+      "target": "smtp::tcpconnect",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:225",
+      "weight": 1
+    },
+    {
+      "source": "file::smtp",
+      "target": "smtp::starttls",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:256",
+      "weight": 1
+    },
+    {
+      "source": "file::smtp",
+      "target": "smtp::parseextensions",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:284",
+      "weight": 1
+    },
+    {
+      "source": "file::smtp",
+      "target": "smtp::open",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:298",
+      "weight": 1
+    },
+    {
+      "source": "file::smtp",
+      "target": "smtp::authenticate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:336",
+      "weight": 1
+    },
+    {
+      "source": "file::smtp",
+      "target": "smtp::dotstuff",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:373",
+      "weight": 1
+    },
+    {
+      "source": "file::smtp",
+      "target": "smtp::transmit",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:379",
+      "weight": 1
+    },
+    {
+      "source": "file::smtp",
+      "target": "smtp::verifysmtp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:415",
+      "weight": 1
+    },
+    {
+      "source": "file::smtp",
+      "target": "smtp::sendviasmtp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:429",
+      "weight": 1
+    },
+    {
+      "source": "file::smtp",
+      "target": "smtp::usermessage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/smtp.ts:470",
+      "weight": 1
+    },
+    {
+      "source": "file::csv",
+      "target": "csv::escapecell",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/csv.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/csv.ts:5",
+      "weight": 1
+    },
+    {
+      "source": "file::csv",
+      "target": "csv::downloadcsv",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/csv.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/csv.ts:13",
+      "weight": 1
+    },
+    {
+      "source": "file::csv",
+      "target": "csv::todaystamp",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/csv.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/csv.ts:33",
+      "weight": 1
+    },
+    {
+      "source": "file::socials",
+      "target": "socials::instagramprofileurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/socials.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/socials.ts:10",
+      "weight": 1
+    },
+    {
+      "source": "file::socials",
+      "target": "socials::linkedinprofileurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/socials.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/socials.ts:21",
+      "weight": 1
+    },
+    {
+      "source": "file::utils",
+      "target": "utils::cn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/utils.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/utils.ts:4",
+      "weight": 1
+    },
+    {
+      "source": "file::leads",
+      "target": "leads::getcontactability",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/leads.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/leads.ts:19",
+      "weight": 1
+    },
+    {
+      "source": "file::gmail",
+      "target": "gmail::getgmailtokens",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:23",
+      "weight": 1
+    },
+    {
+      "source": "file::gmail",
+      "target": "gmail::getfreshaccesstoken",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:46",
+      "weight": 1
+    },
+    {
+      "source": "file::gmail",
+      "target": "gmail::sanitizeheader",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:104",
+      "weight": 1
+    },
+    {
+      "source": "file::gmail",
+      "target": "gmail::sanitizeaddress",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:119",
+      "weight": 1
+    },
+    {
+      "source": "file::gmail",
+      "target": "gmail::isvalidemail",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:129",
+      "weight": 1
+    },
+    {
+      "source": "file::gmail",
+      "target": "gmail::encodeheaderword",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:141",
+      "weight": 1
+    },
+    {
+      "source": "file::gmail",
+      "target": "gmail::hasnonascii",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:167",
+      "weight": 1
+    },
+    {
+      "source": "file::gmail",
+      "target": "gmail::headertext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:176",
+      "weight": 1
+    },
+    {
+      "source": "file::gmail",
+      "target": "gmail::displayname",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:186",
+      "weight": 1
+    },
+    {
+      "source": "file::gmail",
+      "target": "gmail::base64part",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:202",
+      "weight": 1
+    },
+    {
+      "source": "file::gmail",
+      "target": "gmail::buildmimemessage",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:220",
+      "weight": 1
+    },
+    {
+      "source": "file::gmail",
+      "target": "gmail::buildrawemail",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:261",
+      "weight": 1
+    },
+    {
+      "source": "file::gmail",
+      "target": "gmail::sendviagmail",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:277",
+      "weight": 1
+    },
+    {
+      "source": "file::gmail",
+      "target": "gmail::escapehtml",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:308",
+      "weight": 1
+    },
+    {
+      "source": "file::gmail",
+      "target": "gmail::pitchtohtml",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/gmail.ts:318",
+      "weight": 1
+    },
+    {
+      "source": "file::pitch",
+      "target": "pitch::ispitchstatus",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/Pitch.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/Pitch.ts:11",
+      "weight": 1
+    },
+    {
+      "source": "file::organization",
+      "target": "organization::generateinvitecode",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/Organization.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/models/Organization.ts:28",
+      "weight": 1
+    },
+    {
+      "source": "file::groq",
+      "target": "groq::ismodelunavailableerror",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/groq.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/groq.ts:46",
+      "weight": 1
+    },
+    {
+      "source": "file::sse",
+      "target": "sse::extractsseevents",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/sse.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/sse.ts:10",
+      "weight": 1
+    },
+    {
+      "source": "file::format",
+      "target": "format::dayssince",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/format.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/format.ts:4",
+      "weight": 1
+    },
+    {
+      "source": "file::format",
+      "target": "format::timeago",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/format.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/format.ts:14",
+      "weight": 1
+    },
+    {
+      "source": "file::format",
+      "target": "format::formatcurrency",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/format.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/format.ts:27",
+      "weight": 1
+    },
+    {
+      "source": "file::handoff",
+      "target": "handoff::copytext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/handoff.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/handoff.ts:16",
+      "weight": 1
+    },
+    {
+      "source": "file::handoff",
+      "target": "handoff::claimpopup",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/handoff.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/handoff.ts:48",
+      "weight": 1
+    },
+    {
+      "source": "file::handoff",
+      "target": "handoff::navigatepopup",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/handoff.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/handoff.ts:58",
+      "weight": 1
+    },
+    {
+      "source": "file::memory",
+      "target": "memory::scorememory",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/memory.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/memory.ts:45",
+      "weight": 1
+    },
+    {
+      "source": "file::memory",
+      "target": "memory::findsimilarpitches",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/memory.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/memory.ts:56",
+      "weight": 1
+    },
+    {
+      "source": "file::memory",
+      "target": "memory::formatmemoryblock",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/memory.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/memory.ts:138",
+      "weight": 1
+    },
+    {
+      "source": "file::research",
+      "target": "research::absoluteurl",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts:33",
+      "weight": 1
+    },
+    {
+      "source": "file::research",
+      "target": "research::extractsitesignals",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts:44",
+      "weight": 1
+    },
+    {
+      "source": "file::research",
+      "target": "research::researchwebsite",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts:89",
+      "weight": 1
+    },
+    {
+      "source": "file::research",
+      "target": "research::derivesiteflaws",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts:165",
+      "weight": 1
+    },
+    {
+      "source": "file::research",
+      "target": "research::formatsiteflaws",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts:283",
+      "weight": 1
+    },
+    {
+      "source": "file::research",
+      "target": "research::formatsiteresearch",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/research.ts:294",
+      "weight": 1
+    },
+    {
+      "source": "file::audit",
+      "target": "audit::detectflaws",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/audit.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/audit.ts:32",
+      "weight": 1
+    },
+    {
+      "source": "file::audit",
+      "target": "audit::runaudit",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/audit.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/audit.ts:134",
+      "weight": 1
+    },
+    {
+      "source": "file::audit",
+      "target": "audit::formatauditforprompt",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/audit.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/audit.ts:147",
+      "weight": 1
+    },
+    {
+      "source": "file::audit",
+      "target": "audit::derivesiteflaws",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/audit.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/audit.ts:172",
+      "weight": 1
+    },
+    {
+      "source": "file::audit",
+      "target": "audit::formatsiteflaws",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/audit.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/audit.ts:194",
+      "weight": 1
+    },
+    {
+      "source": "file::encryption",
+      "target": "encryption::getkey",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/encryption.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/encryption.ts:33",
+      "weight": 1
+    },
+    {
+      "source": "file::encryption",
+      "target": "encryption::encrypt",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/encryption.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/encryption.ts:45",
+      "weight": 1
+    },
+    {
+      "source": "file::encryption",
+      "target": "encryption::decrypt",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/encryption.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/encryption.ts:58",
+      "weight": 1
+    },
+    {
+      "source": "file::encryption",
+      "target": "encryption::islegacyciphertext",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/encryption.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/encryption.ts:88",
+      "weight": 1
+    },
+    {
+      "source": "file::services",
+      "target": "services::findservice",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/services.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/services.ts:68",
+      "weight": 1
+    },
+    {
+      "source": "file::services",
+      "target": "services::getservice",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/services.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/services.ts:74",
+      "weight": 1
+    },
+    {
+      "source": "file::db",
+      "target": "db::dbconnect",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/db.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/lib/db.ts:36",
+      "weight": 1
+    },
+    {
+      "source": "file::auth",
+      "target": "auth::findbyemail",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts:37",
+      "weight": 1
+    },
+    {
+      "source": "file::auth",
+      "target": "auth::resolveuser",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts:42",
+      "weight": 1
+    },
+    {
+      "source": "file::auth",
+      "target": "auth::authorize",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts:88",
+      "weight": 1
+    },
+    {
+      "source": "file::auth",
+      "target": "auth::signin",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts:117",
+      "weight": 1
+    },
+    {
+      "source": "file::auth",
+      "target": "auth::jwt",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "sourceFile": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts",
+      "sourceLocation": "/Users/pranaysarkar/Desktop/FreelanceOS/src/auth.ts:125",
+      "weight": 1
+    }
+  ],
+  "metadata": {
+    "files": 197,
+    "nodes": 329,
+    "edges": 229,
+    "builtAt": "2026-08-25T18:41:08.494Z"
+  }
+}
