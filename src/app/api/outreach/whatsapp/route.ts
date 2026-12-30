@@ -3,6 +3,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import connectDB from '@/lib/db'
 import Pitch from '@/lib/models/Pitch'
 import { ensureSessionScope } from '@/lib/scope'
+import { buildWhatsAppUrl, formatWhatsAppDigits } from '@/lib/whatsapp'
 
 export async function POST(req: NextRequest) {
   const session = await auth()
@@ -23,11 +24,9 @@ export async function POST(req: NextRequest) {
   const message = pitch.whatsappMsg
     || (pitch.emailBody ?? pitch.fullProposal ?? '').slice(0, 1000)
 
-  // Clean phone number — remove spaces, dashes, leading +
-  const cleanPhone = phone.replace(/[\s\-\(\)]/g, '').replace(/^\+/, '')
-
-  // Build wa.me URL with pre-filled message
-  const waUrl = `https://wa.me/${cleanPhone}?text=${encodeURIComponent(message)}`
+  const cleanPhone = formatWhatsAppDigits(phone)
+  const waUrl = buildWhatsAppUrl(phone, message)
+  if (!waUrl) return NextResponse.json({ error: 'Invalid phone number for WhatsApp' }, { status: 400 })
 
   // Mark whatsapp as ready in pitch
   await Pitch.findByIdAndUpdate(pitchId, {

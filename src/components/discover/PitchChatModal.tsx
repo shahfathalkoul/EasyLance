@@ -9,6 +9,7 @@ import {
 import { toast } from 'sonner'
 import { copyText, claimPopup, navigatePopup } from '@/lib/handoff'
 import { instagramProfileUrl, linkedinProfileUrl } from '@/lib/socials'
+import { buildWhatsAppUrl } from '@/lib/whatsapp'
 import { Mail, MessageCircle, Link2 as LinkIcon2, Camera as CameraIcon } from 'lucide-react'
 
 /* ── Types ─────────────────────────────────────────────── */
@@ -446,7 +447,11 @@ function SendBar(props: {
   const openWhatsApp = () => {
     if (!phone) return
     const tab = claimPopup()
-    const waUrl = `https://wa.me/${phone.replace(/[^\d]/g, '')}?text=${encodeURIComponent(pitchText.slice(0, 900))}`
+    const waUrl = buildWhatsAppUrl(phone, pitchText.slice(0, 900))
+    if (!waUrl) {
+      toast.error('Invalid phone number for WhatsApp')
+      return
+    }
     if (!navigatePopup(tab, waUrl)) window.open(waUrl, '_blank')
     toast.success('WhatsApp opened — press Send')
   }

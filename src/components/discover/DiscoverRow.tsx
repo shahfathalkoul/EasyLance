@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { ChevronDown, MapPin, Star, ExternalLink, AlertTriangle, Check, ArrowRight, Zap } from 'lucide-react'
 import { toast } from 'sonner'
 import { ScoreRing } from './ScoreRing'
+import { buildWhatsAppUrl } from '@/lib/whatsapp'
 import './discover-row.css'
 
 /* ── Brand SVGs ── */
@@ -123,9 +124,7 @@ function extractWaDisplay(raw: string | undefined): string {
 }
 
 function waHref(raw: string | undefined): string {
-  if (!raw) return ''
-  const digits = raw.replace(/\D/g, '')
-  return digits ? `https://wa.me/${digits}` : ''
+  return buildWhatsAppUrl(raw)
 }
 
 

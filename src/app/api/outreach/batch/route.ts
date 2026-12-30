@@ -12,6 +12,7 @@ import Groq from 'groq-sdk'
 import { GROQ_MODEL, GROQ_MODEL_FALLBACKS, isModelUnavailableError } from '@/lib/groq'
 import { researchWebsite, formatSiteResearch } from '@/lib/research'
 import { findSimilarPitches, formatMemoryBlock } from '@/lib/memory'
+import { buildWhatsAppUrl } from '@/lib/whatsapp'
 
 const GROQ_KEYS = [
   process.env.GROQ_API_KEY_1!,
@@ -286,11 +287,13 @@ export async function POST(req: NextRequest) {
             // deep link per lead — one tap opens the chat/app with text pre-filled.
             const channelLinks: Array<{ channel: string; url: string }> = []
             if (channels.whatsapp && lead.businessPhone) {
-              const phone = lead.businessPhone.replace(/[\s\-()]/g, '').replace(/^\+/, '')
-              channelLinks.push({
-                channel: 'whatsapp',
-                url: `https://wa.me/${phone}?text=${encodeURIComponent(pitchData.whatsappMsg || pitchData.emailBody.slice(0, 900))}`,
-              })
+              const url = buildWhatsAppUrl(
+                lead.businessPhone,
+                pitchData.whatsappMsg || pitchData.emailBody.slice(0, 900)
+              )
+              if (url) {
+                channelLinks.push({ channel: 'whatsapp', url })
+              }
             }
             if (channels.linkedin && lead.businessLinkedin) {
               channelLinks.push({ channel: 'linkedin', url: lead.businessLinkedin })
