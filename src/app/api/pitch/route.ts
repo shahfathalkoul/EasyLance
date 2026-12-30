@@ -9,6 +9,7 @@ import { runAudit, formatAuditForPrompt } from '@/lib/audit'
 import { findService, SERVICE_CATALOG } from '@/lib/services'
 import { findSimilarPitches, formatMemoryBlock } from '@/lib/memory'
 import { ensureSessionScope } from '@/lib/scope'
+import { ensureClientForPitch } from '@/lib/clients'
 import connectDB from '@/lib/db'
 import Pitch, { type IPitch } from '@/lib/models/Pitch'
 import Client from '@/lib/models/Client'
@@ -335,7 +336,8 @@ Your non-negotiable rules:
     try {
       await connectDB()
       const userId = session.user.id
-      const clientId = await resolveClientId(clientData._id ?? clientData.clientId, userId)
+      const scope = await ensureSessionScope(session.user.id)
+      const clientId = await ensureClientForPitch(clientData, userId, scope.orgId)
 
       // Built with conditional spreads rather than assigning `undefined`, because a
       // literal `undefined` passed to `doc.set()` unsets the stored field — regenerating
@@ -357,7 +359,6 @@ Your non-negotiable rules:
       // the list. Scoped to `draft` deliberately: a pitch that has been sent carries
       // `sentChannels` and a timestamp, and rewriting its body would falsify the record
       // of an email the recipient already has.
-      const scope = await ensureSessionScope(session.user.id)
       const existing = await Pitch.findOne({
         userId,
         orgId: scope.orgId,

@@ -11,6 +11,7 @@ import connectDB from '@/lib/db'
 import Pitch from '@/lib/models/Pitch'
 import Client from '@/lib/models/Client'
 import { ensureSessionScope } from '@/lib/scope'
+import { ensureClientForPitch } from '@/lib/clients'
 
 /**
  * Chat-driven pitch generation — a two-phase conversation:
@@ -332,9 +333,9 @@ export async function POST(req: Request) {
         try {
             await connectDB()
             const userId = session.user.id
-            const clientId = await resolveClientId(clientData._id ?? clientData.clientId, userId)
-
             const scope = await ensureSessionScope(userId)
+            const clientId = await ensureClientForPitch(clientData, userId, scope.orgId)
+
             const snapshot: Record<string, unknown> = {
                 businessName: String(clientData.businessName),
                 orgId: new mongoose.Types.ObjectId(scope.orgId),
