@@ -35,6 +35,7 @@ export default function LoginPage() {
   // Read directly off `window.location` rather than `useSearchParams`, which would
   // force this page under a Suspense boundary and change how it renders.
   useEffect(() => {
+    router.prefetch('/dashboard')
     const code = new URLSearchParams(window.location.search).get('error')
     if (!code) return
     // `set-state-in-effect` is aimed at effects that loop or cascade. This one reads a
