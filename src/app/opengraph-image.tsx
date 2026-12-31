@@ -5,7 +5,7 @@ import { ImageResponse } from 'next/og'
  * dark surface, red accent. No binary asset to keep in sync.
  */
 export const runtime = 'edge'
-export const alt = 'FreelanceOS — Your entire freelance business, on autopilot'
+export const alt = 'EasyLance — Your entire freelance business, on autopilot'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 
@@ -49,7 +49,7 @@ export default function OpengraphImage() {
           display: 'flex',
           fontSize: 76, fontWeight: 800, letterSpacing: '-0.04em', color: '#FAFAFA',
         }}>
-          Freelance<span style={{ color: '#E5484D' }}>OS</span>
+          Easy<span style={{ color: '#E5484D' }}>Lance</span>
         </div>
         <div style={{ display: 'flex', fontSize: 26, color: 'rgba(255,255,255,0.55)', marginTop: 14 }}>
           Discover · Pitch with ground truth · Close

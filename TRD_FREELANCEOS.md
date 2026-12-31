@@ -1,5 +1,5 @@
-# FreelanceOS — Technical Requirements Document (TRD)
-# Version 1.0 | Read alongside PRD_FREELANCEOS.md
+# EasyLance — Technical Requirements Document (TRD)
+# Version 1.0 | Read alongside PRD_EASYLANCE.md
 
 ---
 
@@ -63,7 +63,7 @@
 ## FOLDER STRUCTURE
 
 ```
-~/Desktop/FreelanceOS/
+~/Desktop/EasyLance/
 ├── app/
 │   ├── (auth)/
 │   │   ├── login/page.tsx
@@ -151,8 +151,8 @@
 ├── middleware.ts                   # Route protection
 ├── tailwind.config.ts
 ├── CLAUDE.md                       # Full project bible
-├── PRD_FREELANCEOS.md              # This PRD
-├── TRD_FREELANCEOS.md              # This TRD
+├── PRD_EASYLANCE.md              # This PRD
+├── TRD_EASYLANCE.md              # This TRD
 ├── .env.local                      # All secrets — NEVER COMMIT
 └── .gitignore                      # Must include .env.local
 ```
@@ -488,7 +488,7 @@ Return ONLY valid JSON. No preamble. No markdown. No code fences.
 | Hardcoded hex colors | Use CSS variables only |
 | Generic SaaS dashboard look | Must feel like Linear.app |
 | Emoji as icons | Use lucide-react only |
-| Changing spacing without being asked | Pranay will reject immediately |
+| Changing spacing without being asked | Reviewer will reject immediately |
 
 ---
 
@@ -510,4 +510,4 @@ middleware.ts        — route protection
 
 ---
 
-*FreelanceOS TRD v1.0 — Technical bible. Read alongside PRD_FREELANCEOS.md.*
+*EasyLance TRD v1.0 — Technical bible. Read alongside PRD_EASYLANCE.md.*

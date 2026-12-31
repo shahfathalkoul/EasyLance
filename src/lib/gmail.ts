@@ -230,7 +230,7 @@ export function buildMimeMessage({
   // Random rather than time-based: a boundary only has to be unique within one message,
   // but it must not appear in the body, and `Date.now()` is guessable enough that a
   // crafted pitch body could collide with it and split the message.
-  const boundary = `freelanceos_${randomBytes(12).toString('hex')}`
+  const boundary = `easylance_${randomBytes(12).toString('hex')}`
   const plain = html.replace(/<[^>]+>/g, '')   // Plain text fallback
   const b64 = transferEncoding === 'base64'
 
@@ -340,7 +340,7 @@ export function pitchToHtml(pitchBody: string, senderName: string): string {
           <!-- Header -->
           <tr>
             <td style="background:linear-gradient(135deg,#1a1a2e 0%,#16213e 100%);padding:28px 40px;">
-              <span style="color:#ff4455;font-size:11px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;">FreelanceOS</span>
+              <span style="color:#ff4455;font-size:11px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;">EasyLance</span>
             </td>
           </tr>
           <!-- Body -->
@@ -353,7 +353,7 @@ export function pitchToHtml(pitchBody: string, senderName: string): string {
           <tr>
             <td style="padding:20px 40px 32px;border-top:1px solid #f0f0f0;">
               <p style="margin:0;font-size:12px;color:#999;">
-                Sent by ${sender} via FreelanceOS
+                Sent by ${sender} via EasyLance
               </p>
             </td>
           </tr>

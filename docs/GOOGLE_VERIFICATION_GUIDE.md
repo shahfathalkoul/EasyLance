@@ -23,7 +23,7 @@ process is fully doable. Everything the submission asks for now exists in this r
 ### Phase 0 — prep (30 min)
 1. Deploy the app to your production domain (Vercel). Verification needs live URLs.
 2. console.cloud.google.com → your project → **OAuth consent screen**:
-   - App name: `FreelanceOS`
+   - App name: `EasyLance`
    - User support email: your inbox
    - Application home page: `https://yourdomain.com`
    - Privacy Policy: `https://yourdomain.com/privacy`
@@ -42,7 +42,7 @@ process is fully doable. Everything the submission asks for now exists in this r
    - Authorized domain + scopes justification. For each scope write plainly:
      - `.../auth/userinfo.email` — "To display which mailbox is connected."
      - `.../auth/gmail.send` — "To send outreach emails the user explicitly composes/
-       launches through FreelanceOS, directly from their own Gmail account."
+       launches through EasyLance, directly from their own Gmail account."
    - A 2–5 minute unlisted YouTube demo video showing: sign-in → Connect Gmail →
      composing/sending one pitch → nothing else touches the inbox.
 6. Submit. Typical review: **3–7 business days**.
@@ -52,7 +52,7 @@ process is fully doable. Everything the submission asks for now exists in this r
    (CASA Tier 2). Current reality: ~$500–$1,500 via an authorized lab for a small SaaS,
    renewed annually. Google emails you the link after the basic review passes. Until that
    assessment completes, Google may show users an "unverified app" interstitial with a
-   working "Advanced → Go to FreelanceOS" path — functional, just not pretty.
+   working "Advanced → Go to EasyLance" path — functional, just not pretty.
 
 ## Interim mode (today → verification day)
 - **You + early testers:** add their addresses under Test users; they get true one-tap.

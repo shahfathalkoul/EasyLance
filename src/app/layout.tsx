@@ -11,8 +11,8 @@ const APP_URL = process.env.NEXT_PUBLIC_APP_URL ?? 'http://localhost:3000'
 export const metadata: Metadata = {
   metadataBase: new URL(APP_URL),
   title: {
-    default: 'FreelanceOS — Your entire freelance business, on autopilot',
-    template: '%s · FreelanceOS',
+    default: 'EasyLance — Your entire freelance business, on autopilot',
+    template: '%s · EasyLance',
   },
   description:
     'Find local businesses with digital gaps, generate AI pitches grounded in live website audits, run email & WhatsApp outreach from your own accounts, and close deals in one pipeline.',
@@ -20,19 +20,19 @@ export const metadata: Metadata = {
     'freelance CRM', 'client acquisition', 'AI pitch generator', 'cold outreach',
     'lead generation', 'agency workspace', 'freelancer tools',
   ],
-  authors: [{ name: 'FreelanceOS' }],
-  applicationName: 'FreelanceOS',
+  authors: [{ name: 'EasyLance' }],
+  applicationName: 'EasyLance',
   openGraph: {
     type: 'website',
     url: APP_URL,
-    siteName: 'FreelanceOS',
-    title: 'FreelanceOS — Your entire freelance business, on autopilot',
+    siteName: 'EasyLance',
+    title: 'EasyLance — Your entire freelance business, on autopilot',
     description:
       'Discover clients with real digital gaps, send ground-truth AI pitches from your own Gmail and WhatsApp, and track every deal to close — solo or with your whole team.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'FreelanceOS — Your entire freelance business, on autopilot',
+    title: 'EasyLance — Your entire freelance business, on autopilot',
     description:
       'Discover clients with real digital gaps, send ground-truth AI pitches, and close deals — solo or with your team.',
   },

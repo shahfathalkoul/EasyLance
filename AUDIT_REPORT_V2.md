@@ -1,4 +1,4 @@
-# FreelanceOS — Full Audit Report v2 (2026-08-24)
+# EasyLance — Full Audit Report v2 (2026-08-24)
 
 > **v3 ADDENDUM (same day):** Agentic research + RAG pitch memory built · campaign
 > WhatsApp/LinkedIn/Instagram send-queue shipped · Gmail failure now self-explains.
@@ -197,7 +197,7 @@ Your fix, click by click:
 3. Left menu → **APIs & Services → OAuth consent screen**
 4. If it shows "Publishing status: Testing" → find **Test users** → **+ Add users**
 5. Add the Gmail address you're connecting → Save
-6. Back in FreelanceOS → Settings → Connect Gmail again → it will pass
+6. Back in EasyLance → Settings → Connect Gmail again → it will pass
 
 Also verify **Gmail API** is enabled: APIs & Services → Library → search "Gmail API" → Enable.
 For other people to connect without whitelisting, you'd publish the app to Production

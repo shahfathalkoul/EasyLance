@@ -2,8 +2,8 @@ import type { MetadataRoute } from 'next'
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: 'FreelanceOS — Freelance business on autopilot',
-    short_name: 'FreelanceOS',
+    name: 'EasyLance — Freelance business on autopilot',
+    short_name: 'EasyLance',
     description:
       'Find clients with real digital gaps, send ground-truth AI pitches, and close deals — solo or with your team.',
     start_url: '/dashboard',

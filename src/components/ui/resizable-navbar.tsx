@@ -86,7 +86,7 @@ export function NavItems({
 export function NavbarLogo() {
   return (
     <Link href="/" className="flex items-center gap-0 flex-shrink-0 text-[16px] font-[800] tracking-[-0.05em] no-underline leading-none" style={{ color: "#F0EEF8" }}>
-      Freelance<span style={{ color: "#c30101", fontStyle: "normal" }}>OS</span>
+      Easy<span style={{ color: "#c30101", fontStyle: "normal" }}>Lance</span>
     </Link>
   );
 }

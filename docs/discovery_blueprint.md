@@ -1,4 +1,4 @@
-# FreelanceOS — /discover Discovery Console Blueprint
+# EasyLance — /discover Discovery Console Blueprint
 # Final Version — Validated by Antigravity + Codex + Claude Code
 # Read before writing any /discover code
 
@@ -22,7 +22,7 @@ It does 5 jobs in one flow:
 - Scores **rank**, but never **exclude**. Every local business stays visible.
 - Every lead must answer: *why this business? what is wrong? what can I offer? can I do this? what should I say?*
 - The UI must feel like an **industrial terminal instrument panel**, not a generic SaaS dashboard.
-- If screenshotted with the logo removed, the page must still be recognizable as FreelanceOS.
+- If screenshotted with the logo removed, the page must still be recognizable as EasyLance.
 - **Zero-cost constraint:** Groq (free tier) + Google PageSpeed (25k/day free) + local n8n. No paid APIs.
 - Performance budget: max 10 animated elements simultaneously. No canvas. No requestAnimationFrame loops.
 
@@ -31,7 +31,7 @@ It does 5 jobs in one flow:
 ## DIFFERENTIATION STATEMENT
 
 Most tools say: *"Here are leads."*  
-FreelanceOS says: *"Here are all businesses in this locality. Here are the ones to contact first. Here is what is wrong. Here is whether you can solve it. Here is exactly what to say."*
+EasyLance says: *"Here are all businesses in this locality. Here are the ones to contact first. Here is what is wrong. Here is whether you can solve it. Here is exactly what to say."*
 
 That is the moat.
 
@@ -433,5 +433,5 @@ When 0 results found — do NOT show a sad illustration. Show:
 
 ---
 
-*FreelanceOS Discovery Blueprint — Final Version — All agents aligned.*
+*EasyLance Discovery Blueprint — Final Version — All agents aligned.*
 *Implement Phase 1 first. Do not skip to Phase 3 without Phase 1-2 complete.*

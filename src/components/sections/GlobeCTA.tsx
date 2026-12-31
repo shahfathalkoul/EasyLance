@@ -82,7 +82,7 @@ export default function GlobalReach() {
             marginBottom: '40px',
             maxWidth: '420px',
           }}>
-            FreelanceOS scans platforms globally — surface high-fit leads from New York to Singapore, and pitch them automatically.
+            EasyLance scans platforms globally — surface high-fit leads from New York to Singapore, and pitch them automatically.
           </p>
 
         </motion.div>

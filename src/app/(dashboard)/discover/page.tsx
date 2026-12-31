@@ -43,7 +43,7 @@ interface CacheMetrics {
   savedCredits: number
 }
 
-const SEARCH_STORAGE_KEY = 'freelanceos_discover_state_v2'
+const SEARCH_STORAGE_KEY = 'easylance_discover_state_v2'
 
 // Hard ceiling so seenIds can't grow unboundedly — it ships to the server with
 // every search, and used to be persisted forever.
@@ -256,7 +256,7 @@ export default function DiscoverPage() {
       }
 
       try {
-        const userPlan = (typeof window !== 'undefined' && localStorage.getItem('freelanceos_plan')) || 'free'
+        const userPlan = (typeof window !== 'undefined' && localStorage.getItem('easylance_plan')) || 'free'
         const response = await fetch('/api/discover', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },

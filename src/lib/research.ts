@@ -97,7 +97,7 @@ export async function researchWebsite(rawUrl: string): Promise<SiteResearch> {
   try {
     const res = await safeFetch(url, {
       signal: controller.signal,
-      headers: { 'User-Agent': 'Mozilla/5.0 (compatible; FreelanceOSBot/1.0; +research)' },
+      headers: { 'User-Agent': 'Mozilla/5.0 (compatible; EasyLanceBot/1.0; +research)' },
     })
 
     // Read at most MAX_HTML_BYTES so a 50 MB page can't stall the pipeline.

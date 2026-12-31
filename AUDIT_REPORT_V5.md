@@ -1,4 +1,4 @@
-# FreelanceOS — Full Audit Report v5 (2026-08-25)
+# EasyLance — Full Audit Report v5 (2026-08-25)
 
 Scope: post-login UI premium pass · Gmail one-tap path · privacy/terms (Google
 verification prerequisites) · regression verification. Landing page untouched per

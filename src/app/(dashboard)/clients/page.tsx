@@ -165,7 +165,7 @@ export default function ClientsPage() {
               <button
                 onClick={() => {
                   downloadCsv(
-                    `freelanceos-clients-${todayStamp()}.csv`,
+                    `easylance-clients-${todayStamp()}.csv`,
                     ['Business', 'Industry', 'Location', 'Status', 'Email', 'Phone', 'Website', 'Instagram', 'LinkedIn', 'Gaps', 'Created'],
                     filteredClients.map(c => [
                       c.businessName, c.industry ?? '', c.location ?? '', c.status,

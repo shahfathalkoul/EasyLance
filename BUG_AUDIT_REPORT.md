@@ -1,4 +1,4 @@
-# FreelanceOS — Bug Audit Report
+# EasyLance — Bug Audit Report
 
 > **STATUS (2026-08-24):** All findings below have been fixed except where noted.
 > M3 was already fixed server-side before this pass; L2 (clients pagination) and L4
@@ -63,7 +63,7 @@ The persistence effect serializes **everything** — full `results` array, `pitc
 ### M3. Client-supplied `plan` trusted from localStorage
 **File:** `src/app/(dashboard)/discover/page.tsx` (lines 242–250) + `src/app/api/discover/route.ts`
 
-The tier (`free`/`pro`…) is read from `localStorage.getItem('freelanceos_plan')` and posted to the API. If the route uses it to gate result limits/depth, any user can flip the value in DevTools and unlock paid scan depth. Server must derive plan from the session/user record, not the request body.
+The tier (`free`/`pro`…) is read from `localStorage.getItem('easylance_plan')` and posted to the API. If the route uses it to gate result limits/depth, any user can flip the value in DevTools and unlock paid scan depth. Server must derive plan from the session/user record, not the request body.
 **Fix direction:** Ignore client `plan`; resolve from authenticated user document.
 
 ### M4. Contactability score double-counts phone

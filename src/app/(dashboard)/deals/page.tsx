@@ -263,7 +263,7 @@ export default function DealsPage() {
   const exportCsv = () => {
     if (allDealRows.length === 0) return
     downloadCsv(
-      `freelanceos-pipeline-${todayStamp()}.csv`,
+      `easylance-pipeline-${todayStamp()}.csv`,
       ['Business', 'Location', 'Stage', 'Estimated Value', 'Won Value', 'Currency', 'Channel', 'Next Action', 'Next Action Date', 'Notes', 'Pitched At', 'Created'],
       allDealRows.map(d => [
         d.businessName, d.businessLocation ?? '', d.stage,

@@ -60,7 +60,7 @@ export default function Footer() {
         width: '100%',
         textAlign: 'center'
       }}>
-        FreelanceOS
+        EasyLance
       </div>
 
 
@@ -91,7 +91,7 @@ export default function Footer() {
               maxWidth: '280px',
               paddingRight: '20px'
             }}>
-              © copyright FreelanceOS {year}. All rights reserved.
+              © copyright EasyLance {year}. All rights reserved.
             </p>
           </div>
 

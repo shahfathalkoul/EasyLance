@@ -1,8 +1,8 @@
-# FreelanceOS — Project Documentation v1.0
+# EasyLance — Project Documentation v1.0
 
 ## What We Built
 
-FreelanceOS — a freelancer automation platform landing page. Dark, premium, Raycast-inspired. Everything documented below.
+EasyLance — a freelancer automation platform landing page. Dark, premium, Raycast-inspired. Everything documented below.
 
 ---
 
@@ -238,7 +238,7 @@ Body has subtle SVG noise overlay at 3% opacity — gives premium tactile feel.
 | `Navbar` | Fixed floating pill navbar, scroll-responsive |
 | `Footer` | Standard footer |
 | `FloatingDock` | Desktop icon spring scale / Mobile hamburger menu |
-| `Logo` | SVG FreelanceOS logo (star shape) |
+| `Logo` | SVG EasyLance logo (star shape) |
 | `Container` | Max-width wrapper |
 
 ### UI Primitives

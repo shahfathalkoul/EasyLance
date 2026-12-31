@@ -156,7 +156,7 @@ export default function AuthRightPanel() {
               letterSpacing: '0.05em',
             }}
           >
-            freelanceos — {current.label}
+            easylance — {current.label}
           </span>
         </div>
 

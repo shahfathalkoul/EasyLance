@@ -141,7 +141,7 @@ export default function LoginPage() {
               fontFamily: 'Inter, sans-serif',
             }}
           >
-            Sign in to your FreelanceOS account.
+            Sign in to your EasyLance account.
           </p>
         </div>
 

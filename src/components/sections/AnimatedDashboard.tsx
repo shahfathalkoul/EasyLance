@@ -159,7 +159,7 @@ function MacMenubar() {
 function Dock() {
   return (
     <div style={{ position: 'absolute', bottom: '14px', left: '50%', transform: 'translateX(-50%)', display: 'flex', alignItems: 'center', gap: '3px', padding: '7px 12px', background: 'rgba(16,16,26,0.7)', border: '1px solid rgba(255,255,255,0.11)', borderRadius: '12px', backdropFilter: 'blur(30px) saturate(160%)', WebkitBackdropFilter: 'blur(30px) saturate(160%)', boxShadow: '0 10px 32px rgba(0,0,0,0.65)', zIndex: 5 }}>
-      {/* FreelanceOS app icon */}
+      {/* EasyLance app icon */}
       <div style={{ width: '34px', height: '34px', borderRadius: '8px', background: C.accent, display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 0 16px rgba(90,13,12,0.55)', marginRight: '5px' }}>
         <svg width="14" height="14" viewBox="0 0 16 16" fill="white"><path d="M8 1L10.2 6.8L16 8L10.2 9.2L8 15L5.8 9.2L0 8L5.8 6.8L8 1Z"/></svg>
       </div>
@@ -405,7 +405,7 @@ export default function AnimatedDashboard() {
                 ) : (
                   <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', height: '100%', gap: '6px' }}>
                     <div style={{ fontSize: '34px', fontWeight: 900, letterSpacing: '-0.05em', color: 'rgba(255,255,255,0.06)', lineHeight: 1 }}>
-                      Freelance<span style={{ color: 'rgba(90,13,12,0.18)' }}>OS</span>
+                      Easy<span style={{ color: 'rgba(90,13,12,0.18)' }}>Lance</span>
                     </div>
                     <div style={{ fontSize: '11px', color: C.dim }}>Select a client to preview</div>
                   </div>
@@ -417,7 +417,7 @@ export default function AnimatedDashboard() {
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 18px', height: '38px', borderTop: `1px solid ${C.borderDim}` }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
                 <svg width="9" height="9" viewBox="0 0 16 16" fill={C.accent}><path d="M8 1L10.2 6.8L16 8L10.2 9.2L8 15L5.8 9.2L0 8L5.8 6.8L8 1Z"/></svg>
-                <span style={{ fontSize: '10px', color: C.muted, fontWeight: 500 }}>FreelanceOS</span>
+                <span style={{ fontSize: '10px', color: C.muted, fontWeight: 500 }}>EasyLance</span>
                 <span style={{ fontSize: '10px', color: C.dim }}>· {rows} clients found</span>
               </div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>

@@ -285,7 +285,7 @@ export default function Problem() {
             marginRight: 'auto',
             lineHeight: 1.6,
           }}>
-            Every freelancer faces the same three nightmares. We built FreelanceOS to kill them.
+            Every freelancer faces the same three nightmares. We built EasyLance to kill them.
           </p>
         </motion.div>
 

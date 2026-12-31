@@ -1,11 +1,11 @@
-<h1 align="center">FreelanceOS</h1>
+<h1 align="center">EasyLance</h1>
 
 <p align="center">
   <strong>Find local businesses that need your services, pitch them with AI using what's actually on their website, and track the deals, all from one dashboard.</strong>
 </p>
 
 <p align="center">
-  <a href="https://freelanceos-red.vercel.app"><img alt="Live demo" src="https://img.shields.io/badge/demo-freelanceos--red.vercel.app-C41425"></a>
+  <a href="https://easylance-red.vercel.app"><img alt="Live demo" src="https://img.shields.io/badge/demo-easylance--red.vercel.app-C41425"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-green"></a>
   <img alt="Next.js 16" src="https://img.shields.io/badge/Next.js-16-black?logo=next.js">
   <img alt="TypeScript strict" src="https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript">
@@ -16,9 +16,9 @@
 
 ## Live demo
 
-**<https://freelanceos-red.vercel.app>**: sign up with email or Google. The dashboard is behind login.
+**<https://easylance-red.vercel.app>**: sign up with email or Google. The dashboard is behind login.
 
-![FreelanceOS landing page](docs/images/landing-hero.png)
+![EasyLance landing page](docs/images/landing-hero.png)
 
 ---
 
@@ -31,7 +31,7 @@ Freelancers who sell to local businesses (web developers, designers, video edito
 3. Write a cold email from scratch, or send a generic template that gets ignored.
 4. Track who was contacted, and who replied, in a spreadsheet.
 
-The process is slow, and the generic pitch is the expensive part: a message that doesn't say anything specific about the business reads as spam. FreelanceOS automates the search and the research. The pitch is then built from facts checked on the lead's live website, such as "your homepage still says *Coming Soon*" or "your footer says © 2021", not from guesses.
+The process is slow, and the generic pitch is the expensive part: a message that doesn't say anything specific about the business reads as spam. EasyLance automates the search and the research. The pitch is then built from facts checked on the lead's live website, such as "your homepage still says *Coming Soon*" or "your footer says © 2021", not from guesses.
 
 ---
 
@@ -388,8 +388,8 @@ Copy the template and fill it in: `cp .env.example .env.local`. Only the variabl
 ### Run
 
 ```bash
-git clone https://github.com/Zakuroooo/FreelanceOS.git
-cd FreelanceOS
+git clone https://github.com/Zakuroooo/EasyLance.git
+cd EasyLance
 npm ci
 cp .env.example .env.local      # fill in
 npm run dev                     # http://localhost:3000

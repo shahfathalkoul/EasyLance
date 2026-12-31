@@ -6,8 +6,8 @@ import { Plus, X } from 'lucide-react'
 
 const FAQS = [
   {
-    q: 'How does FreelanceOS find clients automatically?',
-    a: 'FreelanceOS connects to Upwork, LinkedIn, and other platforms via our n8n automation layer. It monitors job postings in real-time, scores them against your skills profile, and fires personalized AI-generated pitches — all without you lifting a finger.',
+    q: 'How does EasyLance find clients automatically?',
+    a: 'EasyLance connects to Upwork, LinkedIn, and other platforms via our n8n automation layer. It monitors job postings in real-time, scores them against your skills profile, and fires personalized AI-generated pitches — all without you lifting a finger.',
   },
   {
     q: 'Is the AI pitch quality good enough to actually win jobs?',
@@ -19,7 +19,7 @@ const FAQS = [
   },
   {
     q: 'Can I white-label the client portal for my agency?',
-    a: 'Absolutely — this is an Agency tier feature. Your clients see your brand, your domain, and your portal. FreelanceOS runs invisibly in the background as your operations engine.',
+    a: 'Absolutely — this is an Agency tier feature. Your clients see your brand, your domain, and your portal. EasyLance runs invisibly in the background as your operations engine.',
   },
   {
     q: 'What platforms do the outreach automations support?',

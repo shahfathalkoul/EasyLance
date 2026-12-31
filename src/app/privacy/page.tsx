@@ -14,7 +14,7 @@ const SECTIONS = [
   {
     Icon: Lock,
     title: 'Gmail access',
-    body: 'When you connect Gmail, we request exactly two permissions: your email address, and permission to send mail on your behalf (gmail.send). OAuth tokens are encrypted at rest and used exclusively to deliver the emails you explicitly send through FreelanceOS. We never read, scan, or store anything from your inbox.',
+    body: 'When you connect Gmail, we request exactly two permissions: your email address, and permission to send mail on your behalf (gmail.send). OAuth tokens are encrypted at rest and used exclusively to deliver the emails you explicitly send through EasyLance. We never read, scan, or store anything from your inbox.',
   },
   {
     Icon: Eye,
@@ -55,7 +55,7 @@ export default function PrivacyPage() {
             Your data belongs to you.
           </h1>
           <p style={{ color: '#8A8A9A', fontSize: 15, marginBottom: 8 }}>
-            FreelanceOS is a client-acquisition workspace for freelancers. This policy explains
+            EasyLance is a client-acquisition workspace for freelancers. This policy explains
             exactly what we store, why, and what we never touch.
           </p>
           <p style={{ color: '#4A4A5A', fontSize: 12, marginBottom: 44 }}>Last updated: August 2026</p>

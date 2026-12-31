@@ -1,4 +1,4 @@
-# FreelanceOS — SaaS Transformation Report (2026-08-25)
+# EasyLance — SaaS Transformation Report (2026-08-25)
 
 From single-user tool → **multi-tenant, team-ready SaaS** you can sell to agencies
 (whitelist-style: they buy in, share an invite code with their team, everyone works one

@@ -1,4 +1,4 @@
-# FreelanceOS — "Make It The Best" Upgrade Plan (2026-08-24)
+# EasyLance — "Make It The Best" Upgrade Plan (2026-08-24)
 
 > **STATUS: ✅ U1–U6 SHIPPED & VERIFIED** — typecheck clean · build clean (33 routes) ·
 > **21/21 vitest tests pass** (5 suites) · 0 lint errors in touched files · graph rebuilt.

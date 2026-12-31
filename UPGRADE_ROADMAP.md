@@ -1,9 +1,9 @@
-# FreelanceOS — Product Upgrade Roadmap (brainstorm, prioritized)
+# EasyLance — Product Upgrade Roadmap (brainstorm, prioritized)
 
 ## Shipped this pass — Brand & discoverability foundation
 - Favicon: signal-arc mark as `icon.svg` + generated `apple-icon.png` (180px) +
   PWA icons 192/512 in /public — one consistent identity everywhere
-- Full metadata: title template ("%s · FreelanceOS"), descriptions, keywords,
+- Full metadata: title template ("%s · EasyLance"), descriptions, keywords,
   OpenGraph + Twitter cards, theme-color, robots directives
 - Dynamic branded OG card (`opengraph-image.tsx`, next/og) — renders the mark,
   wordmark and product chips at share time; nothing to keep in sync

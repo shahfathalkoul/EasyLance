@@ -1,23 +1,23 @@
-# FreelanceOS — Product Requirements Document (PRD)
+# EasyLance — Product Requirements Document (PRD)
 # Version 1.0 | Read this before writing any code
 
 ---
 
 ## PROJECT OVERVIEW
 
-**Name:** FreelanceOS  
+**Name:** EasyLance  
 **Tagline:** "Your entire freelance business, on autopilot."  
 **Type:** SaaS web app — B2C, freelancer-focused  
 **Reference:** pitchsnap.me (same stack, same design DNA, red accent)  
-**Developer:** Pranay Sarkar — github.com/Zakuroooo  
+**Developer:** EasyLance — github.com/Zakuroooo  
 **Target deploy:** Vercel + custom domain  
 
 ---
 
 ## WHAT IT DOES
 
-FreelanceOS is a complete freelancer operating system.  
-PitchSnap = pitch writer (manual). FreelanceOS = entire automated business.
+EasyLance is a complete freelancer operating system.  
+PitchSnap = pitch writer (manual). EasyLance = entire automated business.
 
 Full user flow:
 1. Freelancer selects role (Web Dev, Video Creator, Designer, etc.)
@@ -242,4 +242,4 @@ Spring: stiffness: 200, damping: 30
 
 ---
 
-*FreelanceOS PRD v1.0 — Single source of truth. Read before writing any code.*
+*EasyLance PRD v1.0 — Single source of truth. Read before writing any code.*

@@ -1,4 +1,4 @@
-# FreelanceOS — Fix Report & Plan (2026-08-24)
+# EasyLance — Fix Report & Plan (2026-08-24)
 
 > **STATUS: ✅ ALL SHIPPED & VERIFIED** — `npm run typecheck` clean · `npm run build`
 > clean (33 routes incl. new `/notifications` + `/api/notifications`) · 0 lint errors in

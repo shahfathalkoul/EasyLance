@@ -5,7 +5,7 @@
   1. A MongoDB-backed global cache for the expensive 7-layer social enrichment data.
   2. A pagination system ("Load More" offset) for the discovery API.
 - **Why it exists:** To prevent API credit waste on already-enriched leads while keeping data fresh (30-day TTL), and to allow endless iteration of searches without getting stuck on the same 15 results.
-- **Who it is for:** FreelanceOS users searching for leads.
+- **Who it is for:** EasyLance users searching for leads.
 - **Key constraints:** Must avoid redundant API calls, handle rate limits gracefully, and preserve the private nature of user-specific actions (saved/pitched leads).
 - **Explicit non-goals:** We are not caching the initial cheap discovery calls (Apify/Google), only the expensive 7-layer social enrichment.
 

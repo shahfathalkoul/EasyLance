@@ -9,7 +9,7 @@ const SECTIONS = [
   {
     Icon: UserCheck,
     title: 'Your account',
-    body: 'You are responsible for the leads you contact and for complying with applicable anti-spam and telemarketing laws in your jurisdiction (such as TCPA, CAN-SPAM or GDPR). FreelanceOS is a tool; you are the sender of every message.',
+    body: 'You are responsible for the leads you contact and for complying with applicable anti-spam and telemarketing laws in your jurisdiction (such as TCPA, CAN-SPAM or GDPR). EasyLance is a tool; you are the sender of every message.',
   },
   {
     Icon: Zap,
@@ -19,7 +19,7 @@ const SECTIONS = [
   {
     Icon: Mail,
     title: 'Sending limits',
-    body: 'Sending runs through your own connected mailbox (Gmail or SMTP). Your provider&apos;s rate limits and acceptable-use policy apply. FreelanceOS adds no bulk-spam features by design.',
+    body: 'Sending runs through your own connected mailbox (Gmail or SMTP). Your provider&apos;s rate limits and acceptable-use policy apply. EasyLance adds no bulk-spam features by design.',
   },
   {
     Icon: ShieldAlert,
@@ -55,7 +55,7 @@ export default function TermsPage() {
             Simple terms, no traps.
           </h1>
           <p style={{ color: '#8A8A9A', fontSize: 15, marginBottom: 44 }}>
-            By using FreelanceOS you agree to the following. Plain language on purpose.
+            By using EasyLance you agree to the following. Plain language on purpose.
           </p>
         </motion.div>
 

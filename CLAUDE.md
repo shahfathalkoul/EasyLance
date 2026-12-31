@@ -1,4 +1,4 @@
-# FREELANCEOS — MASTER BUILD DOCUMENT
+# EASYLANCE — MASTER BUILD DOCUMENT
 # Version 2.0 | The Single Source of Truth
 # Read EVERY line before writing a single line of code.
 # This document IS the project. Follow it exactly.
@@ -32,13 +32,13 @@
 
 ## SECTION 1 — PROJECT IDENTITY
 
-Name:        FreelanceOS
+Name:        EasyLance
 Tagline:     "Your entire freelance business, on autopilot."
 Type:        SaaS web app — B2C, freelancer-focused
-Developer:   Pranay Sarkar — github.com/Zakuroooo
+Developer:   EasyLance — github.com/Zakuroooo
 Reference:   pitchsnap.me — study this before building anything
-Repo:        https://github.com/Zakuroooo/FreelanceOS.git
-Local:       ~/Desktop/FreelanceOS
+Repo:        https://github.com/Zakuroooo/EasyLance.git
+Local:       ~/Desktop/EasyLance
 Dev server:  localhost:3000
 n8n:         localhost:5678
 Deploy:      Vercel + custom domain
@@ -188,11 +188,11 @@ Mobile hamburger → slide-down menu
 Hidden on dashboard routes
 
 ### Hero — T7
-STITCH PROMPT: "Dark SaaS hero section for FreelanceOS freelancer automation
+STITCH PROMPT: "Dark SaaS hero section for EasyLance freelancer automation
 platform. Left 55%: large editorial headline 'Your entire freelance business,
 on autopilot.' Subheadline about finding + pitching clients automatically.
 Red primary CTA 'Get Started Free' + ghost CTA 'See How It Works'.
-Social proof: 5 avatars + star rating + '2,400+ freelancers using FreelanceOS'.
+Social proof: 5 avatars + star rating + '2,400+ freelancers using EasyLance'.
 Right 45%: anime character placeholder box 280x380px.
 Dark #08080F background. Red #FF2D2D accent. Inter font. Linear.app minimal."
 
@@ -259,7 +259,7 @@ Mock UI previews inside large cards
 ### Success Numbers — T12
 SectionBadge: "THE IMPACT"
 3 AnimatedCounter components:
-  2400+ → "Freelancers using FreelanceOS"
+  2400+ → "Freelancers using EasyLance"
   94%   → "Average pitch open rate"
   12x   → "Faster than manual outreach"
 useInView + count from 0 + once:true + 2s duration
@@ -613,7 +613,7 @@ Use BEFORE: Hero, Problem, HowItWorks, Features, Pricing, FinalCTA
 How: Tell Antigravity: "Send this prompt to Stitch MCP in Experimental Mode
 (Gemini 2.5 Pro). Use the generated mockup as visual reference before building."
 
-Base format: "Dark SaaS [SECTION] for FreelanceOS freelancer automation.
+Base format: "Dark SaaS [SECTION] for EasyLance freelancer automation.
 Dark #08080F bg. Red #FF2D2D accent sparingly. Inter font.
 Editorial minimal Linear.app style. Mobile-first. [SPECIFIC REQUIREMENTS]"
 
@@ -764,7 +764,7 @@ One task = one verifiable unit = one commit.
 ## SECTION 19 — OPENCODE BACKUP
 
 When Antigravity quota hits:
-cd ~/Desktop/FreelanceOS && opencode
+cd ~/Desktop/EasyLance && opencode
 Select: Qwen3.6 Plus Free (High variant)
 Paste same prompt — CLAUDE.md context is same.
 
@@ -772,8 +772,8 @@ Paste same prompt — CLAUDE.md context is same.
 
 ## SECTION 20 — START MESSAGE
 
-When Pranay first messages, say:
-"I have read the complete FreelanceOS master build document.
+When the user first messages, say:
+"I have read the complete EasyLance master build document.
 T1-T4 are done. Starting T5 now.
 Stitch MCP for all landing sections.
 One task. Zero errors. 110% perfection.
@@ -782,8 +782,8 @@ Here is the T5 prompt:"
 
 ---
 
-*FreelanceOS CLAUDE.md v2.0*
-*PitchSnap was the training. FreelanceOS is the mission.*
+*EasyLance CLAUDE.md v2.0*
+*PitchSnap was the training. EasyLance is the mission.*
 
 ## graphify
 

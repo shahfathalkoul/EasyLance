@@ -24,7 +24,7 @@ interface Steps {
   firstPitchSent: boolean
 }
 
-const DISMISS_KEY = 'freelanceos_onboarding_dismissed'
+const DISMISS_KEY = 'easylance_onboarding_dismissed'
 
 export default function OnboardingChecklist() {
   const [steps, setSteps]   = useState<Steps | null>(null)

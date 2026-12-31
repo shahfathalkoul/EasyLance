@@ -214,8 +214,8 @@ export default function Sidebar() {
                   transition={{ duration: 0.18 }}
                   style={{ fontSize: 15, fontWeight: 700, letterSpacing: '-0.03em', whiteSpace: 'nowrap' }}
                 >
-                  <span style={{ color: '#FAFAFA' }}>Freelance</span>
-                  <span style={{ color: '#C41425' }}>OS</span>
+                  <span style={{ color: '#FAFAFA' }}>Easy</span>
+                  <span style={{ color: '#C41425' }}>Lance</span>
                 </motion.div>
               )}
             </AnimatePresence>

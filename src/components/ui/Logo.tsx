@@ -80,8 +80,8 @@ export default function Logo({
               lineHeight: 1,
             }}
           >
-            Freelance
-            <span style={{ color: '#c41425' }}>OS</span>
+            Easy
+            <span style={{ color: '#c41425' }}>Lance</span>
           </span>
           {showTagline && (
             <span

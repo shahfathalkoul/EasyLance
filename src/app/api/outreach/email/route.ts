@@ -56,10 +56,10 @@ export async function POST(req: NextRequest) {
   const { mailer } = resolved
 
   // Build HTML email
-  const html = pitchToHtml(pitch.emailBody ?? pitch.fullProposal ?? '', session.user.name ?? 'FreelanceOS User')
+  const html = pitchToHtml(pitch.emailBody ?? pitch.fullProposal ?? '', session.user.name ?? 'EasyLance User')
 
   const result = await mailer.send({
-    fromName: session.user.name ?? 'FreelanceOS',
+    fromName: session.user.name ?? 'EasyLance',
     to:       toEmail,
     subject:  pitch.emailSubject ?? `Opportunity for ${pitch.businessName}`,
     html,
